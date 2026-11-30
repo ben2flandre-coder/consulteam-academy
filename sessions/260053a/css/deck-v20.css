@@ -66,3 +66,26 @@ main#stage{position:fixed;inset:var(--bar) 0 var(--bottom);padding:0;margin:0;ma
  @media(max-width:700px){.visual-focus.projection>.vis img,.visual-focus.projection:has(.answer)>.vis img{width:100%;max-height:none}.projection-takeaway{font-size:17px}.calculator-view .split{grid-template-columns:1fr}.calculator-view .measure-visual{min-height:280px;padding:22px}.reveal-status{display:none}.cover-scene{background:linear-gradient(110deg,#102c53f7,#102c53c9),url('../assets/img/formation-hauteur.webp') center/cover}.slide .k{font-size:12px}.slide.projection{padding-inline:14px}.dk-bot{overflow-x:auto}.prog{min-width:12px}}
 }
 
+
+/* 2.1.2 — lisibilité en projection (30/11/2026) : textes agrandis, contrastes corrigés, visuel ajusté à la hauteur de l'écran */
+@media screen and (min-width:701px) and (min-height:501px){
+ :root{--fs:clamp(20px,1.72vw,32px)}
+ .slide .k{font-size:max(15px,.7em)!important}
+ .slide .muted{font-size:.86em}
+ .slide .q{font-size:.9em}
+ .slide small{font-size:.86em}
+ .slide th,.slide td{font-size:.92em;padding:.32em .6em}
+ .slide figcaption,.visual-focus.projection>.vis figcaption{font-size:max(14px,.68em)!important}
+ .slide.planche figcaption{font-size:13px!important;margin:2px 0 0}
+ .slide.planche.active{display:flex;flex-direction:column}
+ .slide.planche.active>figure{flex:1 1 0;min-height:0;display:flex;flex-direction:column;margin:0}
+ .slide.planche.active>figure img{flex:1 1 0;min-height:0;height:100%!important;max-height:100%!important;width:100%!important;object-fit:contain}
+ .atl small{font-size:.8em}
+ .fin h1,.interlude h1{color:#fff;font-size:clamp(42px,6vw,90px)}
+ .statement .callout{background:#fff3d8;color:#102c53}
+ .statement .callout strong{color:#102c53}
+ .slide.visual-focus.projection.active{display:flex;flex-direction:column}
+ .slide.visual-focus.projection.active>*{flex:0 0 auto}
+ .slide.visual-focus.projection.active>.vis{flex:1 1 0;min-height:160px;display:flex;flex-direction:column;justify-content:center;margin:8px 0}
+ .slide.visual-focus.projection.active>.vis img{flex:1 1 0;min-height:0;height:100%!important;max-height:100%!important;width:100%!important;object-fit:contain}
+}

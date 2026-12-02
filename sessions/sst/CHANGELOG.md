@@ -1,4 +1,6 @@
 # Journal des changements
+## v0.7.13 — 02/12/2026
+- Visuel F3 (Entrepôt : colis instable) : la victime avait trois bras sur l'image générée par IA. Régénérée par le formateur (anatomie corrigée, même style), remplacée dans la galerie.
 ## v0.7.12 — 15/11/2026
 - Page Grilles de certification : le bouton « Copier le chemin » ne fonctionnant pas non plus en usage réel (API presse-papier indisponible sur ce poste), retiré au profit du chemin affiché en texte sélectionnable, avec retour à la ligne corrigé pour éviter un débordement horizontal sur mobile.
 ## v0.7.11 — 15/11/2026

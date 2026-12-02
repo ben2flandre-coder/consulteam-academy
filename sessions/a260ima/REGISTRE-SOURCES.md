@@ -16,9 +16,13 @@ Habilitation électrique, personnel électricien, recyclage BR et BC (programme 
 - INRS ED 6127, 3e édition, décembre 2020 (copie locale) : BR, p. 12 (connexion/déconnexion en présence de tension maxi 500 V, 63 A en alternatif, hors charge) ; BF-HF prévu par l’A1, p. 11 ; zones et symboles autorisés, p. 40-41 (zone 0 : aucune habilitation requise ; zone 4 : B1V, B2V, BR, BC, BE…) ; DLVR confondue avec la DMA en BT, p. 40 ; recyclage 3 ans recommandé, § 6.2.1.
 - INRS, document de référence SST, version 8 (01/2021) : MAC SST tous les 24 mois.
 
+- Site beepoz.fr (accueil, projets solaires, électricité générale), lu le 02/12/2026 : activités de l’entreprise, sans information sur les installations des participants.
+- INRS ED 6127, 3e édition : BP limité à la manipulation et à la connexion des modules par connecteurs débrochables lors de l’installation initiale d’une chaîne, p. 11, note 6 ; autres opérations sur installations photovoltaïques : « voir NF C 18-510 », p. 12 ; BP max 60 V en courant continu en zone 4, p. 40 ; domaine BT en continu jusqu’à 1 500 V, p. 46.
+
 ## Déductions (signalées comme telles)
 - La limite BR de 500 V / 63 A alternatif hors charge est compatible avec l’amendement A1 : l’ED 6127 (décembre 2020) est postérieure à l’A1 et la cite. Le texte de la norme n’a pas été lu.
 - L’attestation suit l’opération : un BR qui intervient au voisinage la détient ; la seule consignation (BC) n’y soumet pas.
+- Photovoltaïque : ce qu’un BR ou un BC peut faire sur la partie en courant continu n’est pas tranché par l’ED 6127 (renvoi à la norme, non lue) ; les supports disent que le titre de l’employeur le fixe.
 - La mention « suivi individuel renforcé » de l’ED 6127 (§ 8.2) est dépassée depuis le 01/10/2025.
 
 ## Limites non résolues

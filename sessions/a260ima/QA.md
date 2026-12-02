@@ -23,3 +23,6 @@ Six scènes dessinées IL01 à IL06 essayées puis retirées à la demande de Be
 
 ## Livrets
 Livret de formation apprenant : 38 pages, sommaire vérifié, pagination « n / N », annexes « Accident : que faire ? » et « Mon parcours ». Livret du site : 65 pages, sommaire vérifié, pagination « n / N ». Rendu contrôlé page à page (planches).
+
+## Contrôle red team (2 décembre 2026, 21h30)
+Exploration de toutes les pages et fichiers liés depuis l’accueil (173) : 0 lien cassé, 0 image cassée, 0 erreur JavaScript, 0 nom d’une autre session ou d’un autre client, aucune mention « Consulteam Academy » visible (seule l’adresse du site dans le lien du QR code). Pages à 1366 et 375 px : 0 débordement. Galerie 61 visuels, accueil « 61 visuels » et « 7 séquences » cohérents. Livrets PDF (38 et 65 pages) relus : aucun nom interdit. Manifeste `mediatheque/manifest_sha256.json` complété : il couvre désormais les 152 fichiers de la médiathèque (38 manquaient) ; toutes les empreintes vérifiées. Pages chiffrées inchangées depuis leur dernier contrôle (commit 025986b).

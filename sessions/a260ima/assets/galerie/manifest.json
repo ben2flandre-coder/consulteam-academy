@@ -486,5 +486,53 @@
   "categorie": "Chantiers BEEPOZ",
   "statut": "Schéma pédagogique de principe, chantier fictif ; sources : INRS ED 6127, arrêté du 26 septembre 2025 ; relecture par l’assistant, pas de relecteur indépendant.",
   "alt": "Avant de partir sur le chantier : La caisse de consignation se prépare au dépôt : rien ne s’improvise chez le client."
+ },
+ {
+  "fichier": "../../mediatheque/svg/IL01.svg",
+  "titre": "IL01 · Rénovation : remplacer un disjoncteur dans le tableau",
+  "legende": "Appareil de tête condamné, VAT sur les bornes du circuit, nappe isolante sur les bornes amont restées sous tension.",
+  "categorie": "Chantiers BEEPOZ · illustrations",
+  "statut": "Illustration dessinée, scène fictive ; sources : INRS ED 6127, arrêté du 26 septembre 2025 ; relecture par l’assistant, pas de relecteur indépendant.",
+  "alt": "Rénovation : remplacer un disjoncteur dans le tableau : Appareil de tête condamné, VAT sur les bornes du circuit, nappe isolante sur les bornes amont restées sous tension."
+ },
+ {
+  "fichier": "../../mediatheque/svg/IL02.svg",
+  "titre": "IL02 · Borne de recharge : raccorder sur un départ consigné",
+  "legende": "Départ de la borne condamné au tableau, VAT au bornier ; un voyant éteint ne prouve rien.",
+  "categorie": "Chantiers BEEPOZ · illustrations",
+  "statut": "Illustration dessinée, scène fictive ; sources : INRS ED 6127, arrêté du 26 septembre 2025 ; relecture par l’assistant, pas de relecteur indépendant.",
+  "alt": "Borne de recharge : raccorder sur un départ consigné : Départ de la borne condamné au tableau, VAT au bornier ; un voyant éteint ne prouve rien."
+ },
+ {
+  "fichier": "../../mediatheque/svg/IL03.svg",
+  "titre": "IL03 · Bâtiment photovoltaïque : deux sources, deux coupures",
+  "legende": "Réseau et production consignés ; les câbles DC du toit restent sous tension tant qu’il fait jour.",
+  "categorie": "Chantiers BEEPOZ · illustrations",
+  "statut": "Illustration dessinée, scène fictive ; sources : INRS ED 6127, arrêté du 26 septembre 2025 ; relecture par l’assistant, pas de relecteur indépendant.",
+  "alt": "Bâtiment photovoltaïque : deux sources, deux coupures : Réseau et production consignés ; les câbles DC du toit restent sous tension tant qu’il fait jour."
+ },
+ {
+  "fichier": "../../mediatheque/svg/IL04.svg",
+  "titre": "IL04 · Domotique : du 24 V à côté du 230 V",
+  "legende": "Les modules TBT voisinent des borniers 230 V : consigner le départ, VAT, suspendre le pilotage à distance.",
+  "categorie": "Chantiers BEEPOZ · illustrations",
+  "statut": "Illustration dessinée, scène fictive ; sources : INRS ED 6127, arrêté du 26 septembre 2025 ; relecture par l’assistant, pas de relecteur indépendant.",
+  "alt": "Domotique : du 24 V à côté du 230 V : Les modules TBT voisinent des borniers 230 V : consigner le départ, VAT, suspendre le pilotage à distance."
+ },
+ {
+  "fichier": "../../mediatheque/svg/IL05.svg",
+  "titre": "IL05 · Local professionnel : consignation remise par écrit",
+  "legende": "Pince multi-cadenas, zone balisée, attestation de consignation remise au chargé de travaux.",
+  "categorie": "Chantiers BEEPOZ · illustrations",
+  "statut": "Illustration dessinée, scène fictive ; sources : INRS ED 6127, arrêté du 26 septembre 2025 ; relecture par l’assistant, pas de relecteur indépendant.",
+  "alt": "Local professionnel : consignation remise par écrit : Pince multi-cadenas, zone balisée, attestation de consignation remise au chargé de travaux."
+ },
+ {
+  "fichier": "../../mediatheque/svg/IL06.svg",
+  "titre": "IL06 · Préparer le matériel avant de partir sur le chantier",
+  "legende": "VAT essayé, gants contrôlés, écran facial, cadenas, nappe, outils isolés et balisage prêts au véhicule.",
+  "categorie": "Chantiers BEEPOZ · illustrations",
+  "statut": "Illustration dessinée, scène fictive ; sources : INRS ED 6127, arrêté du 26 septembre 2025 ; relecture par l’assistant, pas de relecteur indépendant.",
+  "alt": "Préparer le matériel avant de partir sur le chantier : VAT essayé, gants contrôlés, écran facial, cadenas, nappe, outils isolés et balisage prêts au véhicule."
  }
 ]

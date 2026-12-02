@@ -538,5 +538,35 @@
   "file": "svg/BZ06.svg",
   "bytes": 5409,
   "sha256": "873ac370181798fc25de31747f29d09acdaea2db5c6c17e698a3750279fc9396"
+ },
+ {
+  "file": "svg/IL01.svg",
+  "bytes": 40492,
+  "sha256": "7ef5e65358007c37e425906613af825a7fa35b9788d1ac5e64c76dfef4cab208"
+ },
+ {
+  "file": "svg/IL02.svg",
+  "bytes": 29037,
+  "sha256": "17f314641f3624ca7d1ad02ba512aca86bb21af54dfafaf2cf367c45e9c9f89b"
+ },
+ {
+  "file": "svg/IL03.svg",
+  "bytes": 25971,
+  "sha256": "695ea6e91b8bfb77abf9b8367899965e6e02fcb1fb2e958271b92840e17f7f2e"
+ },
+ {
+  "file": "svg/IL04.svg",
+  "bytes": 33132,
+  "sha256": "bea75a54c1d1099c7dfe7f38619282e9a4a6ccc2a45b6171984a2ba7a75a938a"
+ },
+ {
+  "file": "svg/IL05.svg",
+  "bytes": 44301,
+  "sha256": "23e335d3b40c9982eddbd04d74bfea72dc17ec250c211afc0a4e590a87bd2c14"
+ },
+ {
+  "file": "svg/IL06.svg",
+  "bytes": 21349,
+  "sha256": "45f5c0ca9ef787211263ad11ba4b14ed6470887fdaed73f640b04f38e903a5a7"
  }
 ]

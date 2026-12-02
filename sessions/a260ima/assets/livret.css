@@ -39,7 +39,7 @@
  @top-left{content:"Livret du participant";font:600 7.5pt Inter,sans-serif;color:#5a6b7e;letter-spacing:.06em;text-transform:uppercase;vertical-align:bottom;padding-bottom:3mm}
  @top-right{content:"";font:600 7.5pt Inter,sans-serif;color:#0b68ae;letter-spacing:.06em;text-transform:uppercase;vertical-align:bottom;padding-bottom:3mm}
  @bottom-left{content:"Habilitation électrique · Recyclage A260IMA";font:400 7.5pt Inter,sans-serif;color:#5a6b7e;vertical-align:top;padding-top:4mm}
- @bottom-right{content:counter(page);font:700 9pt Inter,sans-serif;color:#102c53;vertical-align:top;padding-top:3.4mm}}
+ @bottom-right{content:counter(page) " / " counter(pages);font:700 9pt Inter,sans-serif;color:#102c53;vertical-align:top;padding-top:3.4mm}}
 @page cover{margin:0;@top-left{content:none}@top-right{content:none}@bottom-left{content:none}@bottom-right{content:none}}
 @page back{margin:0;@top-left{content:none}@top-right{content:none}@bottom-left{content:none}@bottom-right{content:none}}
 @page intro{@top-right{content:"Avant de commencer"}}
@@ -55,6 +55,9 @@
 @page corr{@top-right{content:"Corrigés"}}
 @page memo{@top-right{content:"Pense-bête et références"}}
 @page notes{@top-right{content:"Notes"}}
+@page acc{@top-right{content:"Annexe · Accident : que faire ?"}}
+@page parc{@top-right{content:"Annexe · Mon parcours"}}
+.p-acc img{max-width:100%;height:auto;max-height:70mm;object-fit:contain}.p-acc figure{break-inside:avoid;margin:3mm 0}.p-parc table{width:100%}
 @media print{
  header.top,.lv-bar,.lv-pb,footer,.no-print{display:none!important}
  body{background:#fff!important}main{padding:0!important;max-width:none!important}
@@ -65,7 +68,7 @@
  .pg{break-before:page}
  .pg:first-child{break-before:auto}
 }
-.p-intro{page:intro}.p-som{page:sommaire}.p-niv{page:niveaux}.p-ch1{page:ch1}.p-ch2{page:ch2}.p-ch3{page:ch3}.p-ch4{page:ch4}.p-ch5{page:ch5}.p-ch6{page:ch6}.p-auto{page:auto}.p-corr{page:corr}.p-memo{page:memo}.p-notes{page:notes}.lv-cover{page:cover}.lv-back{page:back}
+.p-intro{page:intro}.p-som{page:sommaire}.p-niv{page:niveaux}.p-ch1{page:ch1}.p-ch2{page:ch2}.p-ch3{page:ch3}.p-ch4{page:ch4}.p-ch5{page:ch5}.p-ch6{page:ch6}.p-auto{page:auto}.p-corr{page:corr}.p-memo{page:memo}.p-notes{page:notes}.p-acc{page:acc}.p-parc{page:parc}.lv-cover{page:cover}.lv-back{page:back}
 
 /* ---------- couverture ---------- */
 .lv-cover,.lv-back{container-type:inline-size;position:relative;overflow:hidden;background:#102c53;color:#fff}

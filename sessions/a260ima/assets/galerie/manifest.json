@@ -438,5 +438,53 @@
   "categorie": "Illustrations de contexte",
   "statut": "Image synthétique, ni photo du site ni preuve technique · Aucun lavage actif et aucune intervention électrique montrés ; règles d’hygiène et procédures du site non validées.",
   "alt": "Coordination avant nettoyage et maintenance"
+ },
+ {
+  "fichier": "../../mediatheque/svg/BZ01.svg",
+  "titre": "BZ01 · Tableau de logement en rénovation",
+  "legende": "Remplacer un disjoncteur divisionnaire en BR : consigner pour son propre compte, protéger les bornes amont.",
+  "categorie": "Chantiers BEEPOZ",
+  "statut": "Schéma pédagogique de principe, chantier fictif ; sources : INRS ED 6127, arrêté du 26 septembre 2025 ; relecture par l’assistant, pas de relecteur indépendant.",
+  "alt": "Tableau de logement en rénovation : Remplacer un disjoncteur divisionnaire en BR : consigner pour son propre compte, protéger les bornes amont."
+ },
+ {
+  "fichier": "../../mediatheque/svg/BZ02.svg",
+  "titre": "BZ02 · Borne de recharge sur circuit dédié",
+  "legende": "Consigner le départ de la borne avant tout raccordement ; jamais de déconnexion en charge.",
+  "categorie": "Chantiers BEEPOZ",
+  "statut": "Schéma pédagogique de principe, chantier fictif ; sources : INRS ED 6127, arrêté du 26 septembre 2025 ; relecture par l’assistant, pas de relecteur indépendant.",
+  "alt": "Borne de recharge sur circuit dédié : Consigner le départ de la borne avant tout raccordement ; jamais de déconnexion en charge."
+ },
+ {
+  "fichier": "../../mediatheque/svg/BZ03.svg",
+  "titre": "BZ03 · Bâtiment équipé de photovoltaïque : deux sources",
+  "legende": "Consigner le côté alternatif ne met pas la chaîne en courant continu hors tension.",
+  "categorie": "Chantiers BEEPOZ",
+  "statut": "Schéma pédagogique de principe, chantier fictif ; sources : INRS ED 6127, arrêté du 26 septembre 2025 ; relecture par l’assistant, pas de relecteur indépendant.",
+  "alt": "Bâtiment équipé de photovoltaïque : deux sources : Consigner le côté alternatif ne met pas la chaîne en courant continu hors tension."
+ },
+ {
+  "fichier": "../../mediatheque/svg/BZ04.svg",
+  "titre": "BZ04 · Coffret de domotique : c’est de la BT",
+  "legende": "Des modules en très basse tension n’enlèvent rien au danger des borniers 230 V.",
+  "categorie": "Chantiers BEEPOZ",
+  "statut": "Schéma pédagogique de principe, chantier fictif ; sources : INRS ED 6127, arrêté du 26 septembre 2025 ; relecture par l’assistant, pas de relecteur indépendant.",
+  "alt": "Coffret de domotique : c’est de la BT : Des modules en très basse tension n’enlèvent rien au danger des borniers 230 V."
+ },
+ {
+  "fichier": "../../mediatheque/svg/BZ05.svg",
+  "titre": "BZ05 · Local professionnel : consigner en équipe",
+  "legende": "Chargé de consignation, chargé de travaux, exécutants : chacun son rôle et son document.",
+  "categorie": "Chantiers BEEPOZ",
+  "statut": "Schéma pédagogique de principe, chantier fictif ; sources : INRS ED 6127, arrêté du 26 septembre 2025 ; relecture par l’assistant, pas de relecteur indépendant.",
+  "alt": "Local professionnel : consigner en équipe : Chargé de consignation, chargé de travaux, exécutants : chacun son rôle et son document."
+ },
+ {
+  "fichier": "../../mediatheque/svg/BZ06.svg",
+  "titre": "BZ06 · Avant de partir sur le chantier",
+  "legende": "La caisse de consignation se prépare au dépôt : rien ne s’improvise chez le client.",
+  "categorie": "Chantiers BEEPOZ",
+  "statut": "Schéma pédagogique de principe, chantier fictif ; sources : INRS ED 6127, arrêté du 26 septembre 2025 ; relecture par l’assistant, pas de relecteur indépendant.",
+  "alt": "Avant de partir sur le chantier : La caisse de consignation se prépare au dépôt : rien ne s’improvise chez le client."
  }
 ]

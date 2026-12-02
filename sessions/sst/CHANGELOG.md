@@ -1,4 +1,6 @@
 # Journal des changements
+## v0.8.2 — 02/12/2026
+- Visuels IA corrigés par le formateur (anatomie des victimes, même style) : atelier - zone de pincement (scene-f1), bureau - câble au sol (scene-f2), compression directe (s1-saignement-compression), pansement compressif - second bras rétabli (s1-pansement-compressif). Remplacés dans la galerie et les scénarios.
 ## v0.8.1 — 02/12/2026
 - Visuel F3 (Entrepôt : colis instable) : la victime avait trois bras sur l'image générée par IA. Régénérée par le formateur (anatomie corrigée, même style), remplacée dans la galerie.
 ## v0.8.0 — 18/11/2026

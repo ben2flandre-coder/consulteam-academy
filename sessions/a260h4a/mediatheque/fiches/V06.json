@@ -20,7 +20,7 @@
   "version": "1.0",
   "date": "2026-10-19",
   "reviewer": "Relecture par l’assistant ; aucun relecteur technique indépendant ni visa employeur.",
-  "hypothesis": "Installation industrielle agroalimentaire fictive. Aucun équipement du site client relevé.",
+  "hypothesis": "Installation industrielle fictive. Aucun équipement du site client relevé.",
   "prerequisites": "Personnel compétent ; titre, mission, analyse de risques, procédure locale et notices adaptés avant tout acte réel.",
   "sha256": "89b47a8eb02f882254c0cd4d38cc9bfd3aab6aff68b63583d5df30977f4ae4bd"
 }

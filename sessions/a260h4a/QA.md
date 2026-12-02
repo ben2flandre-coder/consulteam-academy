@@ -53,6 +53,6 @@ Points de vigilance, non modifiés : (1) accès formateur : le contenu est chiff
 
 ## Contrôles du 19/11/2026 — mise au niveau des autres plateformes
 - Ajouts : page Secours avec recommandation forte SST ou MAC SST, défi du jour et progression, parcours lisible (objectifs, renvois), bouton secours sur toutes les pages, mode animation et espace formateur re-chiffrés pour A260H4A (accès testé : mauvais code refusé, bon code accepté).
-- Mode animation : 66 diapositives, planning aligné sur le livret (17/12 08:30–12:00 et 13:00–16:30, 18/12 08:30–12:00), diapositives propres au site Panzani retirées, QR codes régénérés vers A260H4A, jalons de fin de jour 1 et de reprise.
+- Mode animation : 66 diapositives, planning aligné sur le livret (17/12 08:30–12:00 et 13:00–16:30, 18/12 08:30–12:00), diapositives propres au site d’une session antérieure retirées, QR codes régénérés vers A260H4A, jalons de fin de jour 1 et de reprise.
 - Livret de formation : annexes « Accident : que faire ? » et « Mon parcours : repères et suivi » (35 pages).
-- Limites : le moteur de diaporama issu d'A260BNA n'a pas la barre de renvois (deck-plus) des diaporamas plus récents ; les renvois passent par les QR codes. Symboles de chaque participant à relever sur leur titre en séance.
+- Limites : le moteur de diaporama issu d'une session antérieure n'a pas la barre de renvois (deck-plus) des diaporamas plus récents ; les renvois passent par les QR codes. Symboles de chaque participant à relever sur leur titre en séance.

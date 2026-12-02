@@ -10,10 +10,10 @@
  {
   "fichier": "../../mediatheque/parties/01.webp",
   "titre": "Partie 01 · Environnement industriel",
-  "legende": "Reconnaître les contraintes d’un environnement agroalimentaire.",
+  "legende": "Reconnaître les contraintes d’un environnement industriel.",
   "categorie": "Affiche et parties",
   "statut": "Support pédagogique illustratif ; aucune conformité normative intégrale ni procédure de site validée. Limites : Contexte fictif ; accès, protections et hygiène non validés.",
-  "alt": "Environnement industriel : Reconnaître les contraintes d’un environnement agroalimentaire."
+  "alt": "Environnement industriel : Reconnaître les contraintes d’un environnement industriel."
  },
  {
   "fichier": "../../mediatheque/parties/02.webp",
@@ -314,7 +314,7 @@
  {
   "fichier": "../../mediatheque/photos/P01.png",
   "titre": "P01 · Convoyeur et armoire fermée",
-  "legende": "Contexte de ligne agroalimentaire fictive pour rechercher les données absentes de l’image.",
+  "legende": "Contexte de ligne de production fictive pour rechercher les données absentes de l’image.",
   "categorie": "Illustrations de contexte",
   "statut": "Support pédagogique non validé par un relecteur indépendant — voir la fiche P01",
   "alt": "Convoyeur et armoire fermée"
@@ -370,7 +370,7 @@
  {
   "fichier": "../../mediatheque/panneaux/PN06.webp",
   "titre": "PN06 · NETTOYAGE ET MAINTENANCE",
-  "legende": "En agroalimentaire, la coordination fait partie de la préparation. Question : Qui doit confirmer la fin du lavage et les conditions de reprise ?",
+  "legende": "En milieu industriel, la coordination fait partie de la préparation. Question : Qui doit confirmer la fin du lavage et les conditions de reprise ?",
   "categorie": "Panneaux pédagogiques",
   "statut": "Support pédagogique, non validé par un relecteur indépendant · Aucun indice IP, compatible chimique ou équipement de lavage validé par la scène. Aucun lavage en cours montré.",
   "alt": "NETTOYAGE ET MAINTENANCE"

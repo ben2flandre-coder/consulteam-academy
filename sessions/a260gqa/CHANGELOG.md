@@ -9,3 +9,6 @@
 
 ## v0.3 — 20/11/2026
 - Fiches secourir et livret : retrait de mentions de relecture interne laissées dans des légendes (« faire valider… ») ; références au Guide des données techniques V5.01 écrites en toutes lettres.
+
+## v0.4 — 02/12/2026
+- Visuels IA corrigés par le formateur, repris depuis la plateforme SST v0.8.2 (anatomie des victimes, même style) : atelier - zone de pincement (scene-f1), bureau - câble au sol (scene-f2), compression directe (s1-saignement-compression), pansement compressif - second bras rétabli (s1-pansement-compressif).

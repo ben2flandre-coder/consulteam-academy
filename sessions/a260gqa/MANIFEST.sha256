@@ -1,4 +1,4 @@
-2f0dc4a058ddc5e1074e0b6e1c928d3c4db9de1eef3289d36591afd348e297a0  ./CHANGELOG.md
+fda93c964f07c9f9884f6db8c90fec68f6ec91367ebf19c96d45503bf0aa0ae9  ./CHANGELOG.md
 9fc8b976106c4b40cca000dc89078efb803ab2943e1c783065d8e6d145e3679f  ./README.md
 50799a10eba704faffeb46319f27a3f3ea0b25caea4f7985317a6e5aba32d061  ./assets/acces.js
 a51017286b25f622ce41e06bed7cb6ea4207f47e4d174b0d4f893dc142fdaaed  ./assets/anim.js
@@ -25,8 +25,8 @@ a243e66a53defc5b612d75a02cccbcc6fca50bb78e5bc0dea6dc689a30065600  ./assets/img/i
 e25af5532e87a6d5f525eee619201e5efcf63fb1d0ddcdfb7aad4af00366d542  ./assets/img/ia/proteger-couper-energie.webp
 7afe7a83c5fe55396628d15b67e1c34784040130a27e144205564b686af14355  ./assets/img/ia/quatre-familles-dangers.webp
 18b3b35848574f156cbcfa373dfcb60ab8bb1b04584a247f4bc4a23d8e1985bd  ./assets/img/ia/remonter-informations.webp
-74b13760cece15c654d87645ec4a82ff893e557816c17a17a215283cdc31ee16  ./assets/img/ia/s1-pansement-compressif.webp
-8c0620e9ad03db53787275b2d869987465093d4ef689c9d2a83ff5308830b8e3  ./assets/img/ia/s1-saignement-compression.webp
+7d2a0460952c821b4fccae5c36570bf50457f467b20bc18792609cae309391d2  ./assets/img/ia/s1-pansement-compressif.webp
+d9c612227acb5b5ace9e5fe8edcd5f2b2d42f0ffdffa3e72326dfc6ada7ceccf  ./assets/img/ia/s1-saignement-compression.webp
 b2aeed696045acc916232fe416c0a35d9bc6b411b5fd5c4508757d9390a6c3bb  ./assets/img/ia/s2-etouffement-abdominales.webp
 f96618bf371d0e928976a14175d9f7c603bc00866f3f3b1be55fd876751089b2  ./assets/img/ia/s2-etouffement-claques.webp
 cfacb5f4c6e1dc3fb46b1b3610baee690b5779227ac7063802e26eb1ac6b6892  ./assets/img/ia/s2-etouffement-nourrisson.webp
@@ -38,8 +38,8 @@ cc3d2930037304f986cbd9bca575aedf21705b2f7ab4a1671b97b2d106818596  ./assets/img/i
 5c79f95960e0bdb8c7d373dcd22557aba79ee5e8da4eada889c5c38011e6a565  ./assets/img/ia/s8-dae-etapes.webp
 0b83cf298b6e0e1e22b23cd2bca017f330590b8b2ebf1a5bbd8ad15e2efe91af  ./assets/img/ia/s8-insufflations.webp
 a704edfe2daab73380226451ff076beeccd1cacc1f46ee6541067c7c48cddc83  ./assets/img/ia/s8-rcp-compressions.webp
-7048264d293237389226363d43c441ddfcb0321134ad52b9b6ab23996d91c960  ./assets/img/ia/scene-f1.webp
-d804b4a0f521355a2b678852fa6feacba86b0112ac0c0bd618a6ae13f6de9e60  ./assets/img/ia/scene-f2.webp
+ea730af005798d9905632e3d257dde56966e588a29961ad84e9e0563d9df1223  ./assets/img/ia/scene-f1.webp
+2d6bd805672fd5a32586527af5ed9386a9e39472f7bddb70e8da8636d0a3ec7f  ./assets/img/ia/scene-f2.webp
 e89f998b6fca2c3cf98ce9a03940cd7ac36ebe29c0a5fed1af0d9035566682b6  ./assets/img/ia/scene-f3.webp
 74b9bfb646e1a9f0a8e3bf9558a3aaf07fc2c50ddd4f8732c3dc74f9d17c9bb2  ./assets/img/ia/scene-f4.webp
 14d5935c4ee5d47410a7f6b8bbb8325368765c33ccc1ee088a470a8ebab2e4bd  ./assets/img/ia/scene-k1.webp
@@ -178,6 +178,6 @@ b0351c088bd700c043f693846de68a15f88702248400910fb980da0fcc931d2d  ./sequences.ht
 8a06be776dfca2959182ccfdd549d0355efbef16ed847fe0647e7c9b183d0726  ./sources.html
 956cc7cc73e017ab90f64aea14b6b512a48c582987e72de200e9a6a0c28e8ad7  ./suivi.html
 9de755ba668a050be0953f6e6c92b15d8ca3c4f6daa4392a97c561b3dfe16337  ./suivre.html
-37a086f6d5dd0b33f2cb4195a4f04482a4a96f4366cb8ee5cbb420897382fdf1  ./sw.js
+ffb6dd669928972a7b30904fd910e06e9b50fabdd87954e2f4a4273d69bc1731  ./sw.js
 0d654f99f12f5ebae569ab52799ccd96577f0569e1002e26221bb3653f642386  ./valider.html
 587f6fb7cd4a933ca95df9face772debb39306f8486b1080f41dabe74cff2cb9  ./visuels-relecture.html

@@ -1,4 +1,6 @@
 # Journal des changements
+## v0.8.4 — 02/12/2026
+- Accès espace formateur : ajout du code « SST-2580-83 » comme variante acceptée en plus du code existant et des e-mails déjà autorisés.
 ## v0.8.3 — 02/12/2026
 - Livret apprenant (complet 93 p. et compact) : les 2 visuels corrigés (compression directe, pansement compressif) étaient encore les anciens dans les PDF déjà générés (export statique antérieur à la correction). Images remplacées directement dans les PDF (4 occurrences sur le complet, 2 sur le compact), pagination et mise en page inchangées. Livret formateur non concerné (ne référence pas ces visuels).
 ## v0.8.2 — 02/12/2026

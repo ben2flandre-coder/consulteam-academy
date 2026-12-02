@@ -1,4 +1,6 @@
 # Journal des changements
+## v0.8.3 — 02/12/2026
+- Livret apprenant (complet 93 p. et compact) : les 2 visuels corrigés (compression directe, pansement compressif) étaient encore les anciens dans les PDF déjà générés (export statique antérieur à la correction). Images remplacées directement dans les PDF (4 occurrences sur le complet, 2 sur le compact), pagination et mise en page inchangées. Livret formateur non concerné (ne référence pas ces visuels).
 ## v0.8.2 — 02/12/2026
 - Visuels IA corrigés par le formateur (anatomie des victimes, même style) : atelier - zone de pincement (scene-f1), bureau - câble au sol (scene-f2), compression directe (s1-saignement-compression), pansement compressif - second bras rétabli (s1-pansement-compressif). Remplacés dans la galerie et les scénarios.
 ## v0.8.1 — 02/12/2026

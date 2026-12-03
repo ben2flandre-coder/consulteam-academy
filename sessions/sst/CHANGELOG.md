@@ -1,4 +1,6 @@
 # Journal des changements
+## v0.8.5 — 03/12/2026
+- Page « Suivre la formation » : ajout d'un QR code bien visible en haut de page (juste après le texte d'explication), distinct des QR codes de séquence. Il ouvre la page d'accueil du support complet (index.html), pas une séquence précise.
 ## v0.8.4 — 02/12/2026
 - Accès espace formateur : ajout du code « SST-2580-83 » comme variante acceptée en plus du code existant et des e-mails déjà autorisés.
 ## v0.8.3 — 02/12/2026

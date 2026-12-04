@@ -1,6 +1,6 @@
 # Version 2.1 — consolidation du 28/11/2026
 
-Pleine largeur à l’écran, menu Pilotage avec reprise de la dernière vue, 15 variantes de schémas pour projection et comparaison géométrique animée. Quinze points du benchmark traités dans les contenus et outils ; six cas avec justification, dossiers d’observation, grille observable, 15 schémas originaux et diaporama de 70 vues statiques + 10 questions. Livret commun HTML/PDF : 54 pages A4 portrait. Cahier « Mon chantier nautique » : 19 pages du livret (pages 24 à 42), reprises à l’identique sur `cahier-chantier.html` (généré par `qa/build_cahier_site.py`). Voir [matrice](qa/PLAN-2.0.md) et [recette finale](qa/RECETTE-2.1.md). Correctifs de clôture : édition du livret harmonisée, prérequis SECU37 complets, grille sans restauration à la visite suivante et valeurs complètes préparées pour l’impression. Les validations matérielles et les visas humains restent distincts de la recette numérique.
+Pleine largeur à l’écran, menu Pilotage avec reprise de la dernière vue, 15 variantes de schémas pour projection et comparaison géométrique animée. Quinze points du benchmark traités dans les contenus et outils ; six cas avec justification, dossiers d’observation, grille observable, 15 schémas originaux et diaporama de 70 vues statiques + 10 questions. Livret commun HTML/PDF : 56 pages A4 portrait. Cahier « Mon chantier nautique » : 19 pages du livret (pages 26 à 44), reprises à l’identique sur `cahier-chantier.html` (généré par `qa/build_cahier_site.py`). Voir [matrice](qa/PLAN-2.0.md) et [recette finale](qa/RECETTE-2.1.md). Correctifs de clôture : édition du livret harmonisée, prérequis SECU37 complets, grille sans restauration à la visite suivante et valeurs complètes préparées pour l’impression. Les validations matérielles et les visas humains restent distincts de la recette numérique.
 
 # Session a260iva — Travail en hauteur / port du harnais (SECU37)
 
@@ -39,3 +39,5 @@ Version 1.7 du 27/11/2026 (revue critique : nœuds redessinés sous la forme des
 
 Recette de la version 1.9 : [qa/RECETTE-1.9.md](qa/RECETTE-1.9.md).
 
+
+Répertoire des dispositifs d’arrêt des chutes et de sécurisation : `complements.html#repertoire` (tableau, fiches EN 353, 354, 355, 358, 360, 361, 362, 363, 795, schémas originaux `assets/svg/antichute-mobile-vertical.svg`, `enrouleur-cone.svg`, `ligne-de-vie-fleche.svg`, `ancrages-en795.svg`) et pages « Répertoire des dispositifs · 1/2 et 2/2 » du livret (56 pages). Source unique : tableaux repris de `complements.html` dans `qa/livret_content.py`.

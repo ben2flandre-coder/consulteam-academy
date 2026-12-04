@@ -3,11 +3,11 @@
   "edition": "2.1",
   "resultats": [
     {
-      "controle": "Livret PDF : 56 pages",
+      "controle": "Livret PDF : 57 pages",
       "conforme": true
     },
     {
-      "controle": "Livret HTML : 56 sections paginées",
+      "controle": "Livret HTML : 57 sections paginées",
       "conforme": true
     },
     {
@@ -31,7 +31,7 @@
       "conforme": true
     },
     {
-      "controle": "Pagination PDF n / 56",
+      "controle": "Pagination PDF n / 57",
       "conforme": true
     },
     {
@@ -119,15 +119,15 @@
       "conforme": true
     },
     {
-      "controle": "index.html : libellé courant 56 pages",
+      "controle": "index.html : libellé courant 57 pages",
       "conforme": true
     },
     {
-      "controle": "apprenants.html : libellé courant 56 pages",
+      "controle": "apprenants.html : libellé courant 57 pages",
       "conforme": true
     },
     {
-      "controle": "apprenant.html : libellé courant 56 pages",
+      "controle": "apprenant.html : libellé courant 57 pages",
       "conforme": true
     },
     {

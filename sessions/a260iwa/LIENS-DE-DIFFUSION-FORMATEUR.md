@@ -15,6 +15,6 @@ Le catalogue Supports ouvre le parcours apprenant. Pour tous ses espaces, Benoî
 
 Hébergement public : le masquage des liens ne constitue pas un contrôle d’accès. Ne pas diffuser le lien formateur comme entrée participant.
 
-L’ancien « livret du site » de 85 pages reste une archive du 20/11. Pour la session, diffuser le livret courant de 56 pages ou le site actualisé.
+L’ancien « livret du site » de 85 pages reste une archive du 20/11. Pour la session, diffuser le livret courant de 57 pages ou le site actualisé.
 
 Contrôles et limites : [recette finale](qa/RECETTE-2.1.md). Visas Consulteam, réception du site, équipements, secours et gestes gardent leur état réel.

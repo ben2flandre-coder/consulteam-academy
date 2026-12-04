@@ -3,11 +3,11 @@
   "edition": "2.1",
   "resultats": [
     {
-      "controle": "Livret PDF : 52 pages",
+      "controle": "Livret PDF : 54 pages",
       "conforme": true
     },
     {
-      "controle": "Livret HTML : 52 sections paginées",
+      "controle": "Livret HTML : 54 sections paginées",
       "conforme": true
     },
     {
@@ -31,7 +31,7 @@
       "conforme": true
     },
     {
-      "controle": "Pagination PDF n / 52",
+      "controle": "Pagination PDF n / 54",
       "conforme": true
     },
     {
@@ -119,19 +119,19 @@
       "conforme": true
     },
     {
-      "controle": "index.html : libellé courant 52 pages",
+      "controle": "index.html : libellé courant 54 pages",
       "conforme": true
     },
     {
-      "controle": "apprenants.html : libellé courant 52 pages",
+      "controle": "apprenants.html : libellé courant 54 pages",
       "conforme": true
     },
     {
-      "controle": "apprenant.html : libellé courant 52 pages",
+      "controle": "apprenant.html : libellé courant 54 pages",
       "conforme": true
     },
     {
-      "controle": "Cahier chantier : 17 pages dans le livret PDF et 17 sections sur le site",
+      "controle": "Cahier chantier : 19 pages dans le livret PDF et 19 sections sur le site",
       "conforme": true
     },
     {
@@ -139,7 +139,7 @@
       "conforme": true
     },
     {
-      "controle": "78 vues de projection : 68 statiques + 10 QCM",
+      "controle": "80 vues de projection : 70 statiques + 10 QCM",
       "conforme": true
     },
     {

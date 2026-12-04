@@ -97,3 +97,6 @@ main#stage{position:fixed;inset:var(--bar) 0 var(--bottom);padding:0;margin:0;ma
  #stage .slide.statement .callout,#stage .slide.statement .callout *{color:#102c53!important}
  #stage .slide strong,#stage .slide b{font-weight:700}
 }
+
+/* v2.3 photos dans les diapositives */
+.slide figure.photo img{max-height:34vh;width:100%;object-fit:cover;border-radius:8px;background:#eef2f6}.slide figure.photo figcaption{font-size:.6em}

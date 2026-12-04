@@ -40,3 +40,9 @@
   @media(max-width:760px){body{font-size:17px}main{padding:24px 16px 100px}.hub-start{padding:24px 20px;margin-bottom:30px}.hub-toc{grid-template-columns:1fr}.hub-toc>div{padding:18px}.card{padding:20px}.expand-view{padding:7px 9px;font-size:12px}.fig{padding:8px}}
 }
 @media print{.expand-view{display:none!important}}
+
+/* v2.3 photos libres de droit et schémas */
+figure.photo{margin:14px 0}figure.photo img{display:block;width:100%;max-width:560px;height:auto;border-radius:10px;border:1px solid #d5dfeb;background:#eef2f6}
+figure.photo figcaption{font-size:.84em;color:#52677d;line-height:1.45;margin-top:6px}
+.photos2{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}.photos2 figure.photo img{max-width:100%}
+figure.vis.svg img{width:100%;height:auto;border-radius:12px}

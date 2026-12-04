@@ -7,7 +7,7 @@ from livret_content import PAGES
 ROOT=Path(__file__).resolve().parents[1]
 K='Cahier chantier nautique'
 cah=[p for p in PAGES if p['kicker']==K]
-assert len(cah)==17
+assert len(cah)==19
 def cell(s):
     s=str(s)
     if s.strip()=='' or set(s.strip())=={'_'}:return '<td><input class="fill-in" type="text" aria-label="À compléter"></td>'

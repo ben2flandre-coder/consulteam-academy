@@ -1,6 +1,6 @@
 {
   "pages": 22,
-  "local_and_external_references": 1312,
+  "local_and_external_references": 1336,
   "errors": [],
   "scope": "Existence des cibles locales, ancres statiques, attributs, alternatives, syntaxe JS et XML ; les services externes ne sont pas testés par ce contrôle."
 }

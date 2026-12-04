@@ -6,7 +6,7 @@ PAGES=[]
 def p(text):return {'type':'p','text':text}
 def h(text):return {'type':'h','text':text}
 def bullets(*items):return {'type':'list','items':items}
-def table(headers,*rows):return {'type':'table','headers':headers,'rows':rows}
+def table(headers,*rows,ratios=None):return {'type':'table','headers':headers,'rows':rows,'ratios':ratios}
 def alert(text):return {'type':'alert','text':text}
 def notes(label='Mes repères terrain',lines=3):return {'type':'notes','label':label,'lines':lines}
 def image(file,caption,height=160):return {'type':'image','file':file,'caption':caption,'height':height}
@@ -123,6 +123,74 @@ page('Cinq situations propres au chantier','Énoncés fictifs inspirés d’acti
  h('11 · Une visite sous un échafaudage'),p('Le parcours passe sous un poste en activité ; un outil est au bord du plancher.'),notes('Ma décision et ma justification',2),
  p('Repères : 7. Poste stable à protections de bord ; l’escabeau n’est qu’un accès (R. 4323-63, -84). 8. Protection collective avant le passage (R. 4323-59 à -62). 9. Plate-forme à garde-corps ; ancrage dédié et notice sinon (R. 4323-61, -62, -68). 10. Suspendre selon le vent et la notice ; personne sous la charge (R. 4323-68). 11. Neutraliser la zone ; plinthes ou filets (R. 4323-59).'),kicker='Module chantier nautique')
 
+K='Cahier chantier nautique'
+page('Mon chantier nautique : le cahier','Treize pages à remplir pendant la journée, avec mon binôme, à partir de ce que je vois sur le chantier.',
+ p('Ce cahier prolonge le socle SECU37. Il part d’activités que le chantier décrit publiquement : moulage et infusion, assemblage des coques, passerelle et pont, pose des éléments sur le pont et le toit, mise à l’eau, visites de groupe, refit.'),
+ alert('Les tableaux sont vides ou à compléter. Aucune hauteur, aucun équipement et aucune procédure du site n’y est affirmé : ils se recueillent auprès du responsable et dans le document unique.'),
+ table(['Page','Je renseigne'],['Carte et hauteurs','Mes zones de chute et la protection prévue à chaque poste'],['Hiérarchie, accès, échafaudage','Le choix du poste et de l’accès, ce que je contrôle'],['Surfaces, quai, ancrage','Les pièges propres au bateau et à l’eau'],['Examen, secours, plan d’action','Ma décision justifiée, le secours, trois mesures'],['Questions au responsable','Ce que je dois obtenir avant d’intervenir']),
+ notes('Mon poste et mes principales tâches en hauteur',18),kicker=K)
+page('Carte de mon chantier','Repérer où l’on peut tomber, d’un niveau à un autre ou dans l’eau.',
+ p('Dessiner ou annoter le plan du chantier tel que le responsable me le montre : hall de stratification, zone d’assemblage, aire de finition, quai de mise à l’eau, zone d’échafaudages, parcours de visite.'),
+ table(['Repère','Ce que j’y inscris'],['Hall ou zone','Nom, activité, personnes présentes en même temps'],['Accès','Escaliers, échelles, escabeaux, plateformes'],['Bords libres','Ponton, quai, ouvertures du pont, bords de plancher'],['Zones de coactivité','Visiteurs, grutage, travaux sur plusieurs niveaux'],['Points d’alerte et secours','Téléphone, défibrillateur, trousse, accès pompiers']),
+ notes('Plan annoté (croquis) : zones de chute en rouge, protections en bleu',22),kicker=K)
+page('Hauteurs et protections par poste','Une hauteur de chute se mesure ; elle ne se devine pas.',
+ table(['Poste','Hauteur de chute','Protection prévue','Qui l’a décidée'],['Au bord du moule, sur escabeau','________','________________','________'],['Entre deux coques, avant le pont','________','________________','________'],['Pont, ouvertures et bords','________','________________','________'],['Toit du bateau','________','________________','________'],['Mât ou tête de mât','________','________________','________'],['Échafaudage autour de la coque','________','________________','________'],['Bord de quai et ponton','________','________________','________'],ratios=[.34,.16,.3,.2]),
+ h('Comment relever une hauteur'),bullets('Mesurer de la surface où je me tiens jusqu’au niveau inférieur ou à l’eau, pas à l’œil.','Relever aussi ce qui se trouve en dessous : arêtes, structures, personnes, eau.','Noter la date et l’état du poste : une hauteur change quand le bateau avance (pont posé, mât monté, berceau).'),
+ alert('Une case que je ne peux pas remplir devient une question pour le responsable, à noter en dernière page. Il n’existe pas de hauteur minimale qui dispense d’évaluer le risque de chute.'),
+ notes('Poste que je ne comprends pas encore / information manquante',13),kicker=K)
+page('La hiérarchie appliquée aux postes du chantier','Supprimer d’abord, protéger collectivement ensuite, protéger individuellement en dernier.',
+ table(['Niveau','Sur un chantier naval, par exemple'],['1 · Supprimer','Pré-équiper au sol avant la pose du pont ; assembler les éléments avant de monter'],['2 · Protéger collectivement','Plateforme à garde-corps, échafaudage complet, protection de bord et d’ouverture'],['3 · Filet ou dispositif souple','Quand la protection rigide est irréalisable : filet de recueil'],['4 · Protéger individuellement','Antichute sur ancrage validé, secours organisé, jamais seul']),
+ h('Ce que dit le Code du travail'),p('R. 4323-58 : les travaux temporaires en hauteur partent d’un plan de travail adapté. R. 4323-59 : garde-corps rigide, lisse intermédiaire et plinthe, ou mesure équivalente. R. 4323-60 : à défaut, équipements souples de recueil contre les chutes de plus de 3 m. R. 4323-61 : à défaut encore, protection individuelle, travailleur jamais seul, notice.'),
+ table(['Poste étudié','Niveau retenu','Pourquoi pas le niveau au-dessus'],['','',''],['','','']),
+ notes('Ma conclusion pour un poste de mon activité',17),kicker=K)
+page('Accéder au poste','L’accès ne protège pas de la chute : il faut un poste, puis une protection.',
+ table(['Moyen d’accès','Ce que je vérifie avant de monter'],['Échelle','Appuyée sur un support stable, retenue en haut ou en bas, ou calée par un dispositif antidérapant (R. 4323-84)'],['Escabeau ou marchepied','Comme poste de travail seulement dans les cas d’exception de l’article R. 4323-63'],['Passerelle ou plancher','Complet, fixé, avec protections de bord'],['Échafaudage roulant ou fixe','Réceptionné, vérifié, calé, protections complètes'],['Nacelle élévatrice','Autorisation de conduite, vérification de l’appareil, harnais selon la notice']),
+ alert('R. 4323-63 : on ne travaille pas depuis une échelle, un escabeau ou un marchepied, sauf impossibilité technique d’une protection collective ou risque faible pour une intervention brève et non répétitive. R. 4323-84 : l’échelle portable est stabilisée contre un support stable.'),
+ h('Mon accès du jour'),table(['Moyen','Poste atteint','Ce qui manque ou me retient'],['','',''],['','','']),
+ notes('Contrôle fait avec mon binôme',14),kicker=K)
+page('Échafaudage : ce que je contrôle moi-même','Le montage revient à des personnes formées ; je contrôle ce que je vois avant de monter.',
+ p('R. 4323-69 : l’échafaudage se monte, se démonte ou se modifie sous la direction d’une personne compétente, par des travailleurs formés. R. 4323-77 : protection collective sur les côtés extérieurs. Les vérifications (avant mise en service, journalière, au moins tous les trois mois) relèvent de l’arrêté du 21 décembre 2004.'),
+ table(['Avant de monter','Oui','Non','À signaler'],['Marque ou étiquette de réception lisible','[   ]','[   ]','________'],['Pieds calés, sol portant, roues bloquées','[   ]','[   ]','________'],['Garde-corps, lisse intermédiaire et plinthes en place','[   ]','[   ]','________'],['Trappe d’accès fermée, plateformes complètes','[   ]','[   ]','________'],['Accès par l’échelle ou l’escalier intégré, pas par l’extérieur','[   ]','[   ]','________'],['Rien de modifié depuis la dernière vérification','[   ]','[   ]','________'],ratios=[.55,.08,.08,.29]),
+ h('Un cas à trancher'),p('Autour d’une coque, la plinthe est absente côté quai et un tube est posé sur le plancher au bord. Quelqu’un travaille sur le niveau inférieur. Que décide-t-on avant de monter ?'),notes('Décision et motifs',2),p('Repère : ne pas monter, signaler, rétablir la protection ou la plinthe avant usage ; dégager la zone dessous (R. 4323-77).'),
+ alert('Un élément manquant ou modifié : je ne monte pas et je préviens. Je ne démonte jamais un garde-corps pour gagner du temps.'),
+ notes('Échafaudage observé / anomalies / personne prévenue',7),kicker=K)
+page('Surfaces fragiles, glissantes ou encombrées','Le bateau ajoute ses propres pièges au risque de chute.',
+ table(['Piège','Pourquoi il compte','Ce que je fais'],['Résine, gelcoat, poussière','Perte d’adhérence sur plancher, marche et plateforme','Nettoyer, chaussures adaptées, signaler'],['Film et tuyaux d’infusion','Trébuchement près d’un bord','Cheminement dégagé et balisé'],['Trappes et écoutilles ouvertes','Chute d’un niveau à l’autre','Protection rigide, pas seulement un ruban'],['Sol irrégulier sous échelle ou escabeau','Appui instable','Autre accès ou calage adapté'],['Outils au bord d’un plancher','Chute d’objet sur ceux qui sont dessous','Bac, longe d’outil, zone dégagée']),
+ alert('Un ruban signale l’ouverture ; il n’empêche pas de tomber. Dessous, personne ne doit rester quand quelqu’un travaille au-dessus.'),
+ table(['Piège repéré sur mon chantier','Mesure demandée'],['',''],['',''],['','']),
+ notes('Situation à discuter avec mon binôme',15),kicker=K)
+page('Quai, eau et conditions météo','À côté de la hauteur, il y a l’eau, le vent et les charges suspendues.',
+ bullets('Bord de quai ou de ponton : protection de bord ou accès équipé ; être seul augmente la gravité.','R. 4323-68 : on ne travaille pas en hauteur quand les conditions météorologiques menacent la santé ou la sécurité.','Levage : un bateau suspendu ne se stabilise pas à la main au bord libre ; l’appareil et les accessoires ont leurs vérifications propres (arrêté du 1er mars 2004).','R. 4323-55 : la conduite d’un appareil de levage ou d’un engin mobile est réservée aux personnes formées.'),
+ table(['Question avant une manœuvre','Ma réponse'],['Qui dirige la manœuvre, comment s’arrête-t-elle ?','________________'],['Où personne ne doit se trouver (charge, câble) ?','________________'],['Seuil de vent au-delà duquel on suspend ?','________________'],['Comment alerter et récupérer une personne à l’eau ?','________________']),
+ alert('Le seuil de vent n’est pas inventé ici : c’est la consigne du site et la notice de l’appareil qui le fixent.'),
+ notes('Consigne obtenue / personne interrogée',14),kicker=K)
+page('Ancrage sur un bateau','Un point de fixation n’est pas un ancrage antichute tant que son usage n’est pas établi.',
+ table(['Point rencontré','Ce que je ne dois pas supposer','Ce qu’il me faut'],['Chandelier, balcon','Qu’il résiste à une chute','Notice ou calcul du fabricant, usage autorisé'],['Taquet, winch','Qu’il convient à un antichute','Autorisation écrite pour cet usage'],['Mât, étai, chariot','Qu’un hissage vaut une retenue','Dispositif dédié, secours organisé'],['Structure d’échafaudage','Qu’elle sert d’ancrage','Précision du fabricant ou du bureau d’études'],['Anneau installé pour le chantier','Qu’il est valable pour tous','Installateur, limites, nombre de personnes']),
+ h('Un cas à trancher'),p('Un collègue propose de passer la longe autour du chandelier du pont, « parce qu’il a l’air solide ». Que répondre ? Que faut-il avoir en main avant de s’y accrocher ?'),notes('Ma réponse',2),
+ alert('R. 4323-61 : la notice d’utilisation précise les points d’ancrage, les dispositifs d’accrochage et le mode d’emploi. À défaut, je ne m’accroche pas.'),
+ table(['Mon ancrage envisagé','Qui l’a validé ?','Limites d’usage'],['','',''],['','','']),
+ notes('Ancrage retenu / vérification / tirant d’air / personne prévenue',9),kicker=K)
+page('Examen d’adéquation en binôme','Une démarche inspirée de la méthode de l’INRS pour les travaux en façade, transposée ici au chantier.',
+ p('Outil de travail, à remplir à deux : l’objectif est de décider si le poste, l’accès et la protection conviennent à la tâche, pas de remplacer l’analyse du site.'),
+ table(['Question','Réponse','Source'],['La tâche peut-elle se faire depuis le sol ?','',''],['Un poste équipé existe-t-il ?','',''],['Quelle protection collective empêche la chute ?','',''],['Si elle est irréalisable : pourquoi, et quelle solution ensuite ?','',''],['Quel ancrage, validé par qui ?','',''],['Qui est présent, qui peut secourir ?','',''],ratios=[.5,.3,.2]),
+ h('Exemple traité : cas 8, entre deux coques'),p('Tâche : poser un câble entre les deux coques. Sol : non. Poste équipé : la passerelle existe, sans garde-corps. Protection collective : garde-corps ou filet avant le passage (R. 4323-59 et -60). Ancrage : aucun identifié, donc pas de protection individuelle. Secours : non organisé. Décision : suspendre jusqu’à la protection collective.'),
+ alert('Un « je ne sais pas » vaut une suspension du travail jusqu’à l’information utile.'),
+ notes('Décision du binôme : continuer / suspendre / modifier, avec le motif',14),kicker=K)
+page('Secours en hauteur sur un bateau','Prévoir avant de monter : une suspension prolongée est une urgence.',
+ table(['Maillon','Ce que je dois savoir'],['Alerter','Qui, avec quel moyen, avec quelle phrase, vers quel numéro'],['Dégager','Qui peut descendre la victime, avec quel matériel, en combien de temps'],['Attendre','Position, surveillance, premiers gestes à réaliser'],['Évacuer','Accès pour les secours, point de rendez-vous, plan du chantier'],['Tracer','Qui note l’événement, et à qui il remonte']),
+ alert('R. 4323-61 : un travailleur équipé d’un antichute n’est jamais seul. Sans moyen de secours identifié et réalisable, on ne commence pas.'),
+ table(['Question pour le responsable','Réponse'],['Moyens de secours en hauteur disponibles ?',''],['Personnes formées au sauvetage ?',''],['Exercice réalisé : date ?','']),
+ h('Scénario à jouer'),p('Un collègue est suspendu sous la passerelle, entre deux coques. Qui prévient, avec quels mots, vers quel numéro ? Qui prend la direction des gestes ? Que doit-on ne pas faire ?'),notes('Ce que je dis à l’appel, et dans quel ordre',3),
+ notes('Ce qui manque pour que le secours soit réalisable',5),kicker=K)
+page('Mon plan d’action chantier','Trois mesures précises que je propose, avec un responsable et un délai.',
+ table(['Mesure à mener','Pour quel poste','Responsable','Délai'],['1','','',''],['2','','',''],['3','','','']),
+ h('Ce que je fais dès demain'),notes('Mon geste, ma vérification, ce que je signale',4),
+ h('Ce que je demande à mon employeur'),notes('Matériel, formation, organisation, consignes',16),
+ alert('Ce plan est une proposition du stagiaire, à soumettre au responsable. Il ne vaut ni décision de l’employeur ni autorisation de travail.'),kicker=K)
+page('Questions à poser à mon responsable','Les informations à obtenir pour que ce cahier soit complet.',
+ table(['Information','Réponse du responsable'],['Document unique : risques de chute identifiés ?',''],['Procédures de travail en hauteur du chantier ?',''],['Équipements fournis : harnais, longes, antichutes, notices ?',''],['Ancrages autorisés et leurs limites ?',''],['Vérification des EPI et échafaudages : qui, quand ?',''],['Formation et autorisation de conduite : qui les a ?',''],['Secours : moyens, personnes, dernier exercice ?',''],['Visiteurs : parcours et accompagnement ?','']),
+ notes('Réponses obtenues et réponses encore attendues',12),
+ alert('Une réponse manquante n’est pas une réponse. Le formateur ne remplace pas les consignes du chantier.'),kicker=K)
 page('Lire la notice pour décider','Une référence précise, une configuration et des limites à retrouver.',
  table(['Information à rechercher','Ma preuve dans le document'],['Produit, référence, génération, édition','________________________________'],['Fonction et combinaisons autorisées','________________________________'],['Masse équipée et position de l’ancrage','________________________________'],['Liaison, connecteurs, espace libre et repère','________________________________'],['Obstacles, arêtes, déport et effets de la ligne','________________________________'],['Vérification, entretien et secours','________________________________']),
  alert('Une donnée indispensable absente ne se remplace pas par une valeur habituelle. Suspendre le choix jusqu’à une information exploitable.'),

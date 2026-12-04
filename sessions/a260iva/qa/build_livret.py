@@ -81,7 +81,7 @@ def block(c,b,x,y,w):
         return y-height-11
     if kind=='table':
         rows=[[Paragraph(escape(s),STYLES['th']) for s in b['headers']]]+[[Paragraph(escape(str(s)),STYLES['cell']) for s in r] for r in b['rows']]
-        ratios=([.33,.67] if len(b['headers'])==2 else [.3,.35,.35]);t=Table(rows,colWidths=[w*r for r in ratios],hAlign='LEFT')
+        ratios=b.get('ratios') or ([.33,.67] if len(b['headers'])==2 else [.3,.35,.35]);t=Table(rows,colWidths=[w*r for r in ratios],hAlign='LEFT')
         t.setStyle(TableStyle([('BACKGROUND',(0,0),(-1,0),NAVY),('ROWBACKGROUNDS',(0,1),(-1,-1),[colors.white,PALE]),('LINEBELOW',(0,1),(-1,-1),.4,LINE),('VALIGN',(0,0),(-1,-1),'TOP'),('LEFTPADDING',(0,0),(-1,-1),7),('RIGHTPADDING',(0,0),(-1,-1),7),('TOPPADDING',(0,0),(-1,-1),7),('BOTTOMPADDING',(0,0),(-1,-1),7)]))
         _,height=t.wrap(w,1000);t.drawOn(c,x,y-height);return y-height-12
     if kind=='notes':

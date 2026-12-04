@@ -3,11 +3,11 @@
   "edition": "2.1",
   "resultats": [
     {
-      "controle": "Livret PDF : 35 pages",
+      "controle": "Livret PDF : 48 pages",
       "conforme": true
     },
     {
-      "controle": "Livret HTML : 35 sections paginées",
+      "controle": "Livret HTML : 48 sections paginées",
       "conforme": true
     },
     {
@@ -31,7 +31,7 @@
       "conforme": true
     },
     {
-      "controle": "Pagination PDF n / 35",
+      "controle": "Pagination PDF n / 48",
       "conforme": true
     },
     {
@@ -119,15 +119,23 @@
       "conforme": true
     },
     {
-      "controle": "index.html : libellé courant 35 pages",
+      "controle": "index.html : libellé courant 48 pages",
       "conforme": true
     },
     {
-      "controle": "apprenants.html : libellé courant 35 pages",
+      "controle": "apprenants.html : libellé courant 48 pages",
       "conforme": true
     },
     {
-      "controle": "apprenant.html : libellé courant 35 pages",
+      "controle": "apprenant.html : libellé courant 48 pages",
+      "conforme": true
+    },
+    {
+      "controle": "Cahier chantier : 13 pages dans le livret PDF et 13 sections sur le site",
+      "conforme": true
+    },
+    {
+      "controle": "Cahier chantier : lien de menu sur toutes les pages à menu",
       "conforme": true
     },
     {

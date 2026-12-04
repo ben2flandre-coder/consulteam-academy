@@ -1,6 +1,6 @@
 {
   "pages": 34,
-  "bytes": 1732963,
+  "bytes": 1733024,
   "format": "A4 portrait",
   "overflow": [],
   "page_layout": [
@@ -127,7 +127,7 @@
     {
       "page": 22,
       "title": "Quatre décisions de chantier nautique",
-      "bottom": 122,
+      "bottom": 108,
       "overflow": false
     },
     {

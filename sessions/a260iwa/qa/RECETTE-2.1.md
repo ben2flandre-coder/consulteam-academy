@@ -1,3 +1,5 @@
+> Archive héritée de la plateforme source (session 260053A) : conservée pour la traçabilité, elle ne décrit pas les contrôles de cette session.
+
 # Recette de clôture 2.1 - session 260053A
 
 Reprise du 28 novembre 2026 depuis `7197b3b374e0c658b5ccafe1bcd889b4bb93acf4`. Le travail des versions 1.8 à 2.1 est conservé. Les autres sessions ne sont pas modifiées. Le commit contenant ce fichier constitue la référence de cette clôture.

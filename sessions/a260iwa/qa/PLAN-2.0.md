@@ -1,3 +1,5 @@
+> Archive héritée de la plateforme source (session 260053A) : conservée pour la traçabilité, elle ne décrit pas les contrôles de cette session.
+
 # Consolidation 2.0 — session 260053A
 
 Mandat confirmé par Benoît le 28/11/2026 : traiter les quinze points du benchmark et améliorer la variété, la précision et la qualité graphique du diaporama. Publication autorisée dans les dépôts existants.

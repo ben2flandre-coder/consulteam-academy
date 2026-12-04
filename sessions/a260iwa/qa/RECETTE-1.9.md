@@ -1,3 +1,5 @@
+> Archive héritée de la plateforme source (session 260053A) : conservée pour la traçabilité, elle ne décrit pas les contrôles de cette session.
+
 # Recette 1.9 — session 260053A
 
 ## Périmètre

@@ -1,6 +1,6 @@
 {
-  "pages": 48,
-  "bytes": 1721936,
+  "pages": 52,
+  "bytes": 2021083,
   "format": "A4 portrait",
   "overflow": [],
   "page_layout": [
@@ -139,7 +139,7 @@
     {
       "page": 24,
       "title": "Mon chantier nautique : le cahier",
-      "bottom": 77,
+      "bottom": 65,
       "overflow": false
     },
     {
@@ -186,96 +186,120 @@
     },
     {
       "page": 32,
+      "title": "Retenue, maintien et point d’ancrage",
+      "bottom": 63,
+      "overflow": false
+    },
+    {
+      "page": 33,
+      "title": "L’anneau cousu : pourquoi, et quelle longueur ?",
+      "bottom": 57,
+      "overflow": false
+    },
+    {
+      "page": 34,
+      "title": "Schémas de repère : retenue et anneau cousu",
+      "bottom": 67.0,
+      "overflow": false
+    },
+    {
+      "page": 35,
       "title": "Ancrage sur un bateau",
       "bottom": 79,
       "overflow": false
     },
     {
-      "page": 33,
+      "page": 36,
       "title": "Examen d’adéquation en binôme",
       "bottom": 78,
       "overflow": false
     },
     {
-      "page": 34,
+      "page": 37,
       "title": "Secours en hauteur sur un bateau",
       "bottom": 80,
       "overflow": false
     },
     {
-      "page": 35,
+      "page": 38,
+      "title": "Sangles de suspension : soulager les jambes",
+      "bottom": 52.0,
+      "overflow": false
+    },
+    {
+      "page": 39,
       "title": "Mon plan d’action chantier",
       "bottom": 70,
       "overflow": false
     },
     {
-      "page": 36,
+      "page": 40,
       "title": "Questions à poser à mon responsable",
       "bottom": 80,
       "overflow": false
     },
     {
-      "page": 37,
+      "page": 41,
       "title": "Lire la notice pour décider",
       "bottom": 204,
       "overflow": false
     },
     {
-      "page": 38,
+      "page": 42,
       "title": "Longe double : le brin inutilisé",
       "bottom": 180,
       "overflow": false
     },
     {
-      "page": 39,
+      "page": 43,
       "title": "Décider et justifier · 1 / 2",
       "bottom": 307,
       "overflow": false
     },
     {
-      "page": 40,
+      "page": 44,
       "title": "Décider et justifier · 2 / 2",
       "bottom": 321,
       "overflow": false
     },
     {
-      "page": 41,
+      "page": 45,
       "title": "Je vérifie mes acquis · 1 / 2",
       "bottom": 251,
       "overflow": false
     },
     {
-      "page": 42,
+      "page": 46,
       "title": "Je vérifie mes acquis · 2 / 2",
       "bottom": 251,
       "overflow": false
     },
     {
-      "page": 43,
+      "page": 47,
       "title": "Comprendre les réponses",
       "bottom": 249,
       "overflow": false
     },
     {
-      "page": 44,
+      "page": 48,
       "title": "Mon plan d’action",
       "bottom": 222,
       "overflow": false
     },
     {
-      "page": 45,
+      "page": 49,
       "title": "Notes et observations",
       "bottom": 248,
       "overflow": false
     },
     {
-      "page": 46,
+      "page": 50,
       "title": "Retrouver les sources",
       "bottom": 215,
       "overflow": false
     },
     {
-      "page": 47,
+      "page": 51,
       "title": "Crédits et limites des images",
       "bottom": 334,
       "overflow": false

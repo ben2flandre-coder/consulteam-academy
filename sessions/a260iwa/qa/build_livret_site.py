@@ -33,7 +33,7 @@ async def render():
         for f,t in PAGES:
             await pg.goto(f'file://{ROOT}/{f}?e=p',wait_until='load');await pg.wait_for_timeout(600)
             await pg.add_style_tag(content=CSS);await pg.emulate_media(media='print')
-            await pg.evaluate("document.querySelectorAll('details').forEach(d=>d.open=true);document.querySelectorAll('img[loading=lazy]').forEach(i=>i.loading='eager')")
+            await pg.evaluate("document.querySelectorAll('figure.photo').forEach(f=>f.remove());document.querySelectorAll('details').forEach(d=>d.open=true);document.querySelectorAll('img[loading=lazy]').forEach(i=>i.loading='eager')")
             await pg.wait_for_timeout(500)
             d=await pg.pdf(format='A4',print_background=True,prefer_css_page_size=True,scale=0.82)
             out.append((t,PdfReader(io.BytesIO(d))))

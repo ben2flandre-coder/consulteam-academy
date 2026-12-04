@@ -152,7 +152,7 @@ if __name__=='__main__':
     text='\n'.join(pg.extract_text() for pg in reader.pages)
     assert '\ufffd' not in text
     for n in range(2,N):assert str(n)+' / '+str(N) in reader.pages[n-1].extract_text()
-    report={'pages':N,'bytes':pdf.stat().st_size,'format':'A4 portrait','overflow':[],'page_layout':REPORT,'fonts':'Segoe UI et Georgia incorporées','html':'livret.html','pdf':'pdf/livret-formation-a260iwa.pdf'}
+    report={'pages':N,'bytes':pdf.stat().st_size,'format':'A4 portrait','overflow':[],'page_layout':REPORT,'fonts':'polices du dossier de polices utilisé (LIVRET_FONT_DIR ou Windows) incorporées','html':'livret.html','pdf':'pdf/livret-formation-a260iwa.pdf'}
     (ROOT/'qa/livret-layout.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
     print(json.dumps({k:v for k,v in report.items() if k!='page_layout'},ensure_ascii=True))
 

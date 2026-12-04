@@ -1,6 +1,6 @@
 {
   "pages": 35,
-  "bytes": 1734946,
+  "bytes": 1690531,
   "format": "A4 portrait",
   "overflow": [],
   "page_layout": [
@@ -25,7 +25,7 @@
     {
       "page": 5,
       "title": "Les exigences à connaître",
-      "bottom": 195,
+      "bottom": 181,
       "overflow": false
     },
     {
@@ -55,19 +55,19 @@
     {
       "page": 10,
       "title": "Vérifier le tirant d’air",
-      "bottom": 257,
+      "bottom": 229,
       "overflow": false
     },
     {
       "page": 11,
       "title": "Préparer le déplacement",
-      "bottom": 242,
+      "bottom": 228,
       "overflow": false
     },
     {
       "page": 12,
       "title": "Atelier : le huit tressé",
-      "bottom": 223.0,
+      "bottom": 209.0,
       "overflow": false
     },
     {
@@ -85,7 +85,7 @@
     {
       "page": 15,
       "title": "Reconnaître les nœuds d’arrêt",
-      "bottom": 186.0,
+      "bottom": 184.0,
       "overflow": false
     },
     {
@@ -109,19 +109,19 @@
     {
       "page": 19,
       "title": "Préparer le secours avant de monter",
-      "bottom": 243,
+      "bottom": 229,
       "overflow": false
     },
     {
       "page": 20,
       "title": "Trois situations à résoudre",
-      "bottom": 249,
+      "bottom": 221,
       "overflow": false
     },
     {
       "page": 21,
       "title": "Où puis-je tomber sur le chantier ?",
-      "bottom": 127.0,
+      "bottom": 151.0,
       "overflow": false
     },
     {
@@ -133,25 +133,25 @@
     {
       "page": 23,
       "title": "Cinq situations propres au chantier",
-      "bottom": 82,
+      "bottom": 53,
       "overflow": false
     },
     {
       "page": 24,
       "title": "Lire la notice pour décider",
-      "bottom": 192,
+      "bottom": 204,
       "overflow": false
     },
     {
       "page": 25,
       "title": "Longe double : le brin inutilisé",
-      "bottom": 194,
+      "bottom": 180,
       "overflow": false
     },
     {
       "page": 26,
       "title": "Décider et justifier · 1 / 2",
-      "bottom": 321,
+      "bottom": 307,
       "overflow": false
     },
     {
@@ -175,7 +175,7 @@
     {
       "page": 30,
       "title": "Comprendre les réponses",
-      "bottom": 263,
+      "bottom": 249,
       "overflow": false
     },
     {
@@ -203,7 +203,7 @@
       "overflow": false
     }
   ],
-  "fonts": "Segoe UI et Georgia incorporées",
+  "fonts": "polices du dossier de polices utilisé (LIVRET_FONT_DIR ou Windows) incorporées",
   "html": "livret.html",
   "pdf": "pdf/livret-formation-a260iva.pdf"
 }

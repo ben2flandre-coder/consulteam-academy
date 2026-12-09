@@ -8,3 +8,12 @@
 | Données nominatives | Aucune dans les pages publiques ; client cité seulement dans l'espace formateur chiffré |
 | Livrets PDF | Images toutes chargées avant impression ; pagination n / N |
 Limites : NF C 18-510 non consultée ; fascicule 2 § 6.2 non relu le 09/12 ; test sur le site en ligne et sur appareil réel à faire après publication.
+
+
+## Seconde passe, 09/12/2026
+
+- Pages : 9 pages publiques + socle (cours/) testées en 1280 et 390 px : aucun débordement, aucune image cassée, aucun lien interne cassé.
+- Évaluation : 34 questions, 34/34 avec les bonnes réponses, 0/34 à vide.
+- Espaces chiffrés : mauvais code refusé, bon code ouvre formateur (cas chantier inclus) et animation (33 diapositives).
+- Balayage des termes interdits et du code d'accès : aucun dans les pages et PDF (hors données chiffrées).
+- Socle : aucune date ni mention d'une autre session dans le texte affiché.

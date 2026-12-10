@@ -22,3 +22,10 @@ Limites : NF C 18-510 non consultée ; fascicule 2 § 6.2 non relu le 09/12 ; te
 - Ajout séquence S9 (B0, H0, H0V), MS7-MS8, grilles B0/H0, 6 questions, 4 diapositives, fouille simulée en 6 étapes (5 SVG).
 - Tests : pages OK à 1280 et 390 px, images OK, évaluation 42/42, accès formateur refusé (mauvais code) / ouvert (bon code), 12 sections, 37 diapositives.
 - Analyse : aucun code d'accès ni terme exclu dans les fichiers publiés.
+
+## Passe « dynamique » (10/12/2026, après-midi)
+- Accueil refait : scène animée (engin arrêté au grillage, zone de 0,50 m), compteurs, rôles avec acquis à cocher, défi express, frise de la journée (séquence en cours le jour J), tuiles, étapes cliquables, cartes accidents à retourner.
+- Nouvelle page entrainement.html : quiz flash 10 questions chronométrées (banque des 42 questions), 3 situations pas à pas.
+- Parcours : anneau et barre de progression, sommaire collant qui suit la lecture, situations interactives. Menu repliable sur mobile.
+- Aucun contenu réglementaire nouveau : textes repris des données déjà sourcées.
+- Tests : 10 pages OK à 1280 et 390 px, aucune erreur JS, évaluation 42/42, accès formateur OK, quiz et étapes testés au clic. Impression : éléments interactifs masqués ou remplacés par la figure.

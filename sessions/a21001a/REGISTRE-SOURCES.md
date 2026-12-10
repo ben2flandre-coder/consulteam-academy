@@ -47,3 +47,9 @@ Illustrations : `assets/img/ill/` générées par IA (reprises d'un support Cons
 | B6 | Grue sur un chantier sous des lignes aériennes | Kevin Waterhouse | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Crane_at_construction_site_-_geograph.org.uk_-_7593527.jpg |
 
 Non retenues faute de transfert possible depuis l'environnement (licences pourtant vérifiées le 09/12/2026) : « Tranchée de chantier, Cosne-Cours-sur-Loire (1) » (Cjp24, CC BY-SA 4.0), « Borne de repérage des câbles électriques souterrains » (Pyrog, CC BY-SA 4.0), « Underground cable in trench (50855598013) » (domaine public).
+
+## Ajouts B0-H0 (10/12/2026)
+- INRS, « Opérations sur les installations » (MAJ 20/05/2022) : B0/H0 en voisinage simple ; H0V en voisinage renforcé HT ; voisinage renforcé BT interdit aux non-électriciens.
+- Distances (DLVR BT 0,30 m ; DLVR HT 2 m de 1 à 50 kV ; DMA 0,60 m à 20 kV) : reprises du socle a260h4a (arrêté du 9/07/2013 lu le 12/09/2026, non relu le 10/12).
+- Visuels zones-b0h0, situation-b0, situation-h0, fouille-simulee, etapes-fourreau : créations Consulteam (SVG), sans photo de personne.
+- À confirmer : programme HE-BFHF-INI-07 couvre BF-HF ; ajout B0/H0/H0V sur l'avis à valider par Consul Team et l'employeur.

@@ -17,3 +17,8 @@ Limites : NF C 18-510 non consultée ; fascicule 2 § 6.2 non relu le 09/12 ; te
 - Espaces chiffrés : mauvais code refusé, bon code ouvre formateur (cas chantier inclus) et animation (33 diapositives).
 - Balayage des termes interdits et du code d'accès : aucun dans les pages et PDF (hors données chiffrées).
 - Socle : aucune date ni mention d'une autre session dans le texte affiché.
+
+## Passe B0-H0 et pratique simulée (10/12/2026)
+- Ajout séquence S9 (B0, H0, H0V), MS7-MS8, grilles B0/H0, 6 questions, 4 diapositives, fouille simulée en 6 étapes (5 SVG).
+- Tests : pages OK à 1280 et 390 px, images OK, évaluation 42/42, accès formateur refusé (mauvais code) / ouvert (bon code), 12 sections, 37 diapositives.
+- Analyse : aucun code d'accès ni terme exclu dans les fichiers publiés.

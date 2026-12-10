@@ -2,8 +2,8 @@
 <rect width="900" height="430" fill="#fff"/><rect width="900" height="70" fill="#102c53"/><text x="24" y="44" fill="#fff" font-size="26" font-weight="700">Lire le symbole : B F  ·  H F</text>
 <rect x="60" y="110" width="160" height="160" rx="16" fill="#0b68ae"/><text x="140" y="225" text-anchor="middle" font-size="110" font-weight="800" fill="#fff">B</text>
 <rect x="240" y="110" width="160" height="160" rx="16" fill="#f6b63d"/><text x="320" y="225" text-anchor="middle" font-size="110" font-weight="800" fill="#102c53">F</text>
-<text x="140" y="305" text-anchor="middle" font-size="17" fill="#16273d">B = basse tension</text><text x="140" y="328" text-anchor="middle" font-size="17" fill="#16273d">H = haute tension</text>
-<text x="320" y="305" text-anchor="middle" font-size="17" fill="#16273d">F = travaux en fouilles</text><text x="320" y="328" text-anchor="middle" font-size="17" fill="#16273d">près de canalisations isolées</text>
+<text x="135" y="305" text-anchor="middle" font-size="14" fill="#16273d">B = basse tension</text><text x="135" y="328" text-anchor="middle" font-size="14" fill="#16273d">H = haute tension</text>
+<text x="325" y="305" text-anchor="middle" font-size="14" fill="#16273d">F = travaux en fouilles</text><text x="325" y="328" text-anchor="middle" font-size="14" fill="#16273d">près de canalisations isolées</text>
 <rect x="460" y="110" width="400" height="75" rx="10" fill="#eef4fb" stroke="#0b68ae"/><text x="480" y="142" font-size="19" font-weight="700" fill="#102c53">Exécutant BF / HF</text><text x="480" y="168" font-size="16" fill="#16273d">réalise les opérations, sur instructions</text>
 <rect x="460" y="200" width="400" height="75" rx="10" fill="#fff5e0" stroke="#b37400"/><text x="480" y="232" font-size="19" font-weight="700" fill="#102c53">Chargé de chantier BF / HF</text><text x="480" y="258" font-size="16" fill="#16273d">organise, balise, dirige et surveille</text>
 <text x="460" y="315" font-size="16" fill="#16273d">La fonction et le domaine sont écrits</text><text x="460" y="337" font-size="16" fill="#16273d">sur le titre signé par l'employeur.</text>

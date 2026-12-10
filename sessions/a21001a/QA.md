@@ -29,3 +29,10 @@ Limites : NF C 18-510 non consultée ; fascicule 2 § 6.2 non relu le 09/12 ; te
 - Parcours : anneau et barre de progression, sommaire collant qui suit la lecture, situations interactives. Menu repliable sur mobile.
 - Aucun contenu réglementaire nouveau : textes repris des données déjà sourcées.
 - Tests : 10 pages OK à 1280 et 390 px, aucune erreur JS, évaluation 42/42, accès formateur OK, quiz et étapes testés au clic. Impression : éléments interactifs masqués ou remplacés par la figure.
+
+## Passe « claque » (10/12/2026, soir)
+- Diaporama refait : 49 vues (37 diapositives + 11 intercalaires + clôture), couverture animée, intercalaires illustrés par séquence, cartes à icônes et lignes de tableau qui apparaissent au clic, visuels avec crédits, vue d'ensemble (O), plein écran (F), écran noir (B), chrono. Notes formateur inchangées.
+- Site : sections du parcours en cartes avec bandeau illustré, listes en cartes à icônes, titres à icônes, tableaux et encadrés redessinés, glossaire en cartes, en-têtes de page. Textes inchangés.
+- Diapositive « Évaluation théorique » : 28 questions corrigé en 42 (nombre réel).
+- symbole.svg : chevauchement de texte corrigé.
+- Tests : 10 pages OK (1280 et 390 px), aucune erreur JS, évaluation 42/42, accès formateur et animation OK.

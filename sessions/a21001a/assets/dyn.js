@@ -90,3 +90,26 @@ var qz=q('.dx-quiz');if(qz&&QB.length){var N=10,T=30,list,k,sc,errs,tm,left;var 
   q('ul',end).innerHTML=errs.map(function(e){return '<li><b>'+esc(e[1])+'</b><br>'+esc(e[2][e[3]])+' : '+esc(e[4])+'</li>'}).join('')||'<li>Aucune erreur.</li>';if(p>=70)dxConfetti()}};
  qa('.go',qz).forEach(function(b){b.onclick=begin})}
 })();
+
+(function(){var d=document,KW=[["tension|courant|électri|arc", "⚡"], ["employeur|titre|sign", "✍️"], ["formation|théorique", "🎓"], ["avis", "📋"], ["médical|aptitude", "🩺"], ["grillage", "🟥"], ["fourreau", "🔴"], ["plan|récépissé|dt|dict", "🗺"], ["marquage|piquetage", "📍"], ["coffret|poste|affleurant", "🗄"], ["baliser|balisage|balise", "🚧"], ["instruction|consigne", "📣"], ["surveill", "👀"], ["arrêt|arrête|stop", "✋"], ["rend compte|compte", "📞"], ["seul", "👥"], ["prépare|documents", "📂"], ["risque|danger", "⚠️"], ["dégager", "🖐"], ["nettoy", "🧽"], ["riper|ripage", "↔️"], ["soutenir|soutien", "🪢"], ["ouvrir", "🔓"], ["protéger|protection", "🛡"], ["couper|raccorder|réparer", "✂️"], ["déplacer", "🚫"], ["isolant", "🧯"], ["outillage|outil", "🧰"], ["eau|éboulement|circulation", "🌧"], ["qui fait|qui arrête", "🧑‍🤝‍🧑"], ["où passe", "📌"], ["domaine", "🔌"], ["opération", "🛠"], ["matin", "🌅"], ["après-midi", "☀️"], ["fin|évaluation|bilan", "🏁"], ["recyclage", "🔁"], ["identifier", "🔍"], ["réagir|endommagement|accident", "🚨"], ["bt", "🔌"], ["ht", "🗼"], ["intensité|durée|trajet", "⏱"]];
+function ic(t){t=t.toLowerCase();for(var i=0;i<KW.length;i++){if(new RegExp(KW[i][0]).test(t))return KW[i][1]}return '▸'}
+var main=d.querySelector('main');if(!main||d.querySelector('.dx-hero'))return;
+/* en-tête de page */
+var h1=main.querySelector(':scope>h1');if(h1&&!d.querySelector('.dx-pbanner')){var map={'secours':'🚑','glossaire':'🔤','ressources':'🔗','livret':'📖','rex':'🚨','evaluation':'✅'};var k=(location.pathname.split('/').pop()||'').replace('.html','');
+ var w=d.createElement('div');w.className='dx-pagehead';var lead=h1.previousElementSibling&&h1.previousElementSibling.classList.contains('lead')?h1.previousElementSibling:null;
+ w.innerHTML='<span class="ic">'+(map[k]||'📘')+'</span><div></div>';h1.parentNode.insertBefore(w,h1);w.lastChild.appendChild(h1);if(lead){lead.style.margin='0';lead.style.color='#ffd27a';w.lastChild.insertBefore(lead,h1)}}
+/* titres h3 à icône */
+[].slice.call(main.querySelectorAll('h3')).forEach(function(h){if(h.querySelector('.dx-h3i')||h.closest('.dx-step,.dx-flip,.dx-pane'))return;var s=d.createElement('span');s.className='dx-h3i';s.textContent=ic(h.textContent);h.insertBefore(s,h.firstChild)});
+/* listes en cartes */
+[].slice.call(main.querySelectorAll('ul')).forEach(function(u){if(u.closest('nav,.dx-step,.dx-pane,.dx-end,.dx-flip,.gal,footer')||u.className)return;var li=[].slice.call(u.children);if(!li.length)return;
+ u.classList.add('dx-li');var avg=li.reduce(function(a,x){return a+x.textContent.length},0)/li.length;if(li.length>=4&&avg<140)u.classList.add('g2');
+ li.forEach(function(x){x.setAttribute('data-i',ic(x.textContent))})});
+/* tableaux défilants */
+[].slice.call(main.querySelectorAll('table')).forEach(function(t){if(t.parentNode.classList.contains('dx-tw'))return;var w=d.createElement('div');w.className='dx-tw';t.parentNode.insertBefore(w,t);w.appendChild(t)});
+/* paragraphes longs */
+[].slice.call(main.querySelectorAll('section p,.dx-sbody p')).forEach(function(p){if(!p.className&&p.textContent.length>380)p.classList.add('dx-long')});
+/* glossaire en cartes */
+[].slice.call(main.querySelectorAll('dl')).forEach(function(dl){var dts=[].slice.call(dl.querySelectorAll('dt'));if(dts.length<4)return;dl.classList.add('dx-gl');
+ dts.forEach(function(dt){var dd=dt.nextElementSibling,w=d.createElement('div');w.className='dx-term rv';dl.insertBefore(w,dt);w.appendChild(dt);if(dd&&dd.tagName==='DD')w.appendChild(dd);dt.setAttribute('data-l',dt.textContent.trim().charAt(0).toUpperCase())});
+ if('IntersectionObserver' in window){var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})});dl.querySelectorAll('.rv').forEach(function(e){io.observe(e)})}else dl.querySelectorAll('.rv').forEach(function(e){e.classList.add('in')})});
+})();

@@ -81,3 +81,6 @@ Page secours, scénarios (2 x 3 étapes), recommandation SST / MAC SST, lien de 
 
 ## 18/11/2026 : recommandation SST / MAC SST dans les pages réservées
 Diapositive « Habilitation électrique et SST » (animation) et espace formateur : recommandation forte de passer le SST ou le MAC SST. Pages rechiffrées (même clé de contenu, nouvel IV) ; ouverture testée avec bon code et e-mail, refus avec mauvais code ; aucune erreur JavaScript.
+
+## Rechiffrement de l'animation et de l'espace formateur (14/12/2026)
+Ancien code introuvable : pages reconstruites puis rechiffrées avec un nouveau code choisi par le formateur (absent du dépôt) et une adresse autorisée. Animation régénérée depuis le générateur du 14/11 et le contenu actuel (data/content.js), avec la séquence secours du module 8 (10 diapositives reconstituées d'après secours.html), la diapositive de recommandation SST / MAC SST et le greffon deck-plus (plan, Secours, renvois) : 335 diapositives. Espace formateur : préparation, matériel, points à valider, recommandation SST / MAC SST. Test : bon code + adresse (casse et espaces ignorés) ouvre, mauvais code ou adresse refusés. Limite : la séquence secours et la diapositive SST sont reconstituées, pas restaurées à l'identique.

@@ -63,3 +63,9 @@ Points de vigilance, non modifiés : (1) accès formateur : le contenu est chiff
 - Codes internes retirés de l’affichage (légendes, textes alternatifs, titres de schémas, pieds de schémas « sources : S.. », panneaux, scénarios, médiathèque, pages formateur chiffrées, notes de l’animateur). Contrôle automatique du texte rendu sur les 64 pages, ordinateur et mobile : aucun code restant hors références normatives (NF C 18-510 A1, A2).
 - Outil `equilibrage.html` porté depuis A260IMA ; liens depuis l’accueil, le parcours (séquence 4), le cours, le livret ; diapositive ajoutée au mode animation (séquence 4, avec QR code).
 - Pages chiffrées : déchiffrées, nettoyées, rechiffrées avec la même clé (sel de la session) ; aller-retour vérifié sur les 34 pages ; `mediatheque/manifest_sha256.json` recalculé.
+
+## 16/12/2026 · Chantiers CIRCET
+- Ajouts : séquence 7 du parcours, carte d’accueil, section 6 du livret (3 pages), 5 diapositives d’animation (72 au total), 6 questions (banque de 131, thème « circet »), 5 schémas vectoriels `mediatheque/svg/circet-*.svg`, galerie (60 visuels).
+- Sources : Enedis, annexe 5 « Modalités techniques d’utilisation des supports communs » (23/03/2015) ; arrêté du 9 juillet 2013 ; CSPS télécommunications (juin 2024) ; INRS ED 6127.
+- Affiche partie 01 et affiche de synthèse : mention « Exemple agroalimentaire fictif » remplacée par « Exemple fictif » ; en-têtes de la médiathèque publique recalés sur A260H4A · CIRCET.
+- Contrôles : 64 pages bureau et mobile (aucun code, débordement, 404 ni erreur JS), 39 routes du cours, évaluation 75 tirées (thème circet présent), pages chiffrées aller-retour OK.

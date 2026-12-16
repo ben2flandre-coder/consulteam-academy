@@ -5,7 +5,7 @@ Habilitation électrique, personnel électricien, recyclage BR et BC (programme 
 
 ## Origine des contenus
 - Cours de base Consulteam (socle, B0/H0/H0V, BS, BE Manœuvre) dans `cours/base.html`, adapté par `cours/index.html` (table `changes`) et `cours/session.js`.
-- Parcours, évaluation (45 questions, ordre des réponses mélangé à chaque chargement), glossaire, secours, médiathèque : repris d’une session de recyclage de même programme, recentrés sur BR et BC le 02/12/2026.
+- Parcours, évaluation (75 questions tirées par thème dans une banque de 120, ordre des réponses mélangé ; voir la mise à jour du 16 décembre 2026), glossaire, secours, médiathèque : repris d’une session de recyclage de même programme, recentrés sur BR et BC le 02/12/2026.
 - Médiathèque : 24 schémas SVG, 2 illustrations, scénarios corrigés, affiche en 14 parties. Visuels pédagogiques illustratifs, sans conformité normative établie, sans représentation d’un site réel.
 
 ## Sources primaires lues le 02/12/2026
@@ -35,3 +35,9 @@ Habilitation électrique, personnel électricien, recyclage BR et BC (programme 
 
 ## Visuels
 Les images générées par IA sont présentées comme illustratives ; aucune ne sert de procédure ni de preuve de consignation.
+
+
+## Mise à jour du 16 décembre 2026
+- Évaluation : banque portée à 120 questions (les 45 d’origine + 75 questions reprises d’une banque Consulteam déjà sourcée : danger, rôles, VAT, consignation, zones, secours, appareillage de tableau, équilibrage). Références internes retirées des explications. Questions propres à d’autres métiers ou renvoyant à des cas non présents ici écartées. Tirage de 75 questions par stagiaire, au prorata des thèmes.
+- Outil `equilibrage.html` : formule du déséquilibre relue le 16/12/2026 sur [Fluke — Déséquilibre de tension](https://fluke.com/fr/apprendre/blog/moteurs-variateurs-pompes-compresseurs/desequilibre-de-tension) (« % de déséquilibre = (écart max. de V ou I / moy. de V ou I) x 100 » ; connexions desserrées et contacts usés). Courant du neutre : [Chauvin Arnoux D00ZQG50](https://chauvin-arnoux.at/sites/default/files/D00ZQG50.PDF) (extrait, non relu ce jour). Harmoniques de rang 3 dans le neutre : [Schneider Electric CT 202](https://sti.eduscol.education.fr/sites/eduscol.education.fr.sti/files/ressources/techniques/3309/3309-ct202.pdf) (extrait). Valeurs de l’exemple calculées (charges résistives) : 42/18/16 A → neutre 25,06 A, déséquilibre 65,8 % ; 24/26/26 A → neutre 2,0 A, 5,3 %. « Phase et neutre d’un circuit par le même différentiel » : déduction du principe de fonctionnement du différentiel.
+- Limite : les livrets PDF (38 et 65 pages) n’ont pas été régénérés ; ils mentionnent encore l’ancienne évaluation et n’ont pas l’outil d’équilibrage.

@@ -76,3 +76,4 @@ Points de vigilance, non modifiés : (1) accès formateur : le contenu est chiff
 - Évaluation : 130 intitulés reformulés (phrases courtes, vocabulaire simple, sigles expliqués) ; 5 questions hors sujet (photovoltaïque, logement, domotique, borne de recharge) remplacées par des cas CIRCET. Banque de 131, 75 tirées.
 - Tableau « Quel symbole pour quel geste » (H0V, B0, B2V, BR, BC) ajouté au parcours et au livret.
 - Contrôles : 64 pages bureau et mobile, 39 routes du cours, évaluation (inscription, 75 tirées), chiffrement aller-retour 34 pages, recherche des termes industriels dans le site et les PDF.
+- 16/12/2026 (contrôle QR) : tous les QR codes décodés. Corrigé : QR du dos du livret (pointait vers la session A260BNA) ; ajouté un QR « Séquence 7 · Chantiers CIRCET » sur les 5 diapositives CIRCET. 68 QR de l’animation pointent vers A260H4A.

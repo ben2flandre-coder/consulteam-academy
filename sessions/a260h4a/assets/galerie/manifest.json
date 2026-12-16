@@ -1,5 +1,45 @@
 [
  {
+  "fichier": "../../mediatheque/svg/circet-poteau-bt.svg",
+  "titre": "Poteau commun BT : poser un boîtier optique",
+  "legende": "Travail non électrique au voisinage d’un réseau BT aérien : rester hors de la zone 4.",
+  "categorie": "Schémas vectoriels",
+  "statut": "Schéma de principe, sans échelle, chantier fictif · Sources : Enedis (supports communs, 2015), arrêté du 9 juillet 2013, branche des télécommunications (2024), INRS ED 6127.",
+  "alt": "Poteau commun BT : poser un boîtier optique : Travail non électrique au voisinage d’un réseau BT aérien : rester hors de la zone 4."
+ },
+ {
+  "fichier": "../../mediatheque/svg/circet-poteau-hta.svg",
+  "titre": "Poteau commun HTA : garder ses distances",
+  "legende": "Câble optique sur un appui HTA : la ligne reste sous tension, c’est la distance qui protège.",
+  "categorie": "Schémas vectoriels",
+  "statut": "Schéma de principe, sans échelle, chantier fictif · Sources : Enedis (supports communs, 2015), arrêté du 9 juillet 2013, branche des télécommunications (2024), INRS ED 6127.",
+  "alt": "Poteau commun HTA : garder ses distances : Câble optique sur un appui HTA : la ligne reste sous tension, c’est la distance qui protège."
+ },
+ {
+  "fichier": "../../mediatheque/svg/circet-nacelle.svg",
+  "titre": "Nacelle près d’une ligne aérienne",
+  "legende": "Déploiement aérien : la distance se mesure à la position la plus défavorable.",
+  "categorie": "Schémas vectoriels",
+  "statut": "Schéma de principe, sans échelle, chantier fictif · Sources : Enedis (supports communs, 2015), arrêté du 9 juillet 2013, branche des télécommunications (2024), INRS ED 6127.",
+  "alt": "Nacelle près d’une ligne aérienne : Déploiement aérien : la distance se mesure à la position la plus défavorable."
+ },
+ {
+  "fichier": "../../mediatheque/svg/circet-chambre.svg",
+  "titre": "Chambre de tirage et tranchée",
+  "legende": "Réseaux enterrés : on ne creuse et on ne descend qu’après avoir repéré.",
+  "categorie": "Schémas vectoriels",
+  "statut": "Schéma de principe, sans échelle, chantier fictif · Sources : Enedis (supports communs, 2015), arrêté du 9 juillet 2013, branche des télécommunications (2024), INRS ED 6127.",
+  "alt": "Chambre de tirage et tranchée : Réseaux enterrés : on ne creuse et on ne descend qu’après avoir repéré."
+ },
+ {
+  "fichier": "../../mediatheque/svg/circet-local-technique.svg",
+  "titre": "Local technique : BR ou BC ?",
+  "legende": "Tableau BT d’un local ou d’une armoire active : nommer l’opération avant le geste.",
+  "categorie": "Schémas vectoriels",
+  "statut": "Schéma de principe, sans échelle, chantier fictif · Sources : Enedis (supports communs, 2015), arrêté du 9 juillet 2013, branche des télécommunications (2024), INRS ED 6127.",
+  "alt": "Local technique : BR ou BC ? : Tableau BT d’un local ou d’une armoire active : nommer l’opération avant le geste."
+ },
+ {
   "fichier": "../../mediatheque/parties/affiche-synthese.webp",
   "titre": "Affiche de synthèse B2V · BR · BC",
   "legende": "Les 14 rubriques en une vue : environnement, rôles, voisinage, consignation, VAT, EPI, sources, reprise.",

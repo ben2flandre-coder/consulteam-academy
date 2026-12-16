@@ -32,3 +32,9 @@ Exploration de toutes les pages et fichiers liés depuis l’accueil (173) : 0 l
 - Légendes et textes alternatifs du parcours, du livret HTML, de l’accueil et de la galerie : codes internes (PN07, V22, BZ01, « Partie 03 ») retirés de l’affichage ; données de la galerie inchangées.
 - Nouvelle page `equilibrage.html` : simulateur (8 circuits, choix L1/L2/L3), barres et diagramme des courants animés, méthode pas à pas animée, calcul, gestes terrain, limites, 4 questions. Valeurs vérifiées : départ 42/18/16 A → moyenne 25,33 A, écart 16,67 A, 65,8 %, neutre 25,1 A ; après la méthode 24/26/26 A → 5,3 %, neutre 2,0 A. 1366 et 375 px, thème clair et sombre : 0 erreur JavaScript, 0 débordement. Lien depuis l’accueil et la séquence 7 du parcours.
 - Non fait : livrets PDF non régénérés ; pages chiffrées (formateur, animation) non modifiées.
+
+## Visuels sans codes internes (16 décembre 2026, 8h30)
+- 30 schémas vectoriels (V01 à V24, BZ01 à BZ06) : code retiré du titre dessiné dans l’image ; mention « Références S01, S04. » retirée du pied de schéma (24 fichiers). Les sources restent dans `REGISTRE-SOURCES.md` et la médiathèque formateur.
+- 8 panneaux PN01 à PN08 : pied de page « PN07 · S01, S09 · date » masqué (zone blanche), reste du panneau inchangé.
+- `mediatheque/manifest_sha256.json` recalculé (38 empreintes mises à jour, 152 fichiers).
+- Contrôle : accueil, parcours, galerie, livret, évaluation, équilibrage, suivre, cours ouverts sans erreur ni ressource manquante.

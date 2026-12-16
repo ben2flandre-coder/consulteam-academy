@@ -13,21 +13,24 @@
 <button type="button" id="b-pas">Montrer la méthode pas à pas</button>
 <button type="button" class="alt" id="b-hasard">Répartition au hasard</button>
 </div>
+<div id="pas" class="eq-step" aria-live="polite" hidden></div>
 <div class="eq-grid">
 <div id="circ" class="eq-circ" aria-label="Circuits et phase choisie"></div>
 <div class="eq-vis">
-<svg id="bars" viewBox="0 0 360 260" role="img" aria-labelledby="bars-t"><title id="bars-t">Courant par phase et courant dans le neutre</title></svg>
-<svg id="fres" viewBox="-130 -130 260 260" role="img" aria-labelledby="fres-t"><title id="fres-t">Les trois courants décalés de 120° et leur somme, qui passe dans le neutre</title></svg>
-<p class="expl" style="text-align:center;margin-top:0">Les trois courants sont décalés d’un tiers de tour. Mis bout à bout, ils reviennent au point de départ s’ils sont égaux : rien dans le neutre. Sinon, la flèche rouge qui manque, c’est le courant du neutre.</p>
+<p class="eq-leg" aria-hidden="true"><span><i style="background:#8a4b1c"></i>L1</span><span><i style="background:#262626"></i>L2</span><span><i style="background:#8a9099"></i>L3</span><span><i style="background:#1f6fc0"></i>Neutre</span><span>couleurs usuelles des conducteurs</span></p>
+<div class="eq-charts">
+<figure><figcaption>Courant par phase et dans le neutre</figcaption><svg id="bars" viewBox="0 0 360 240" role="img" aria-labelledby="bars-t"><title id="bars-t">Courant par phase et courant dans le neutre</title></svg></figure>
+<figure><figcaption>Les trois courants et leur somme</figcaption><svg id="fres" viewBox="-130 -130 260 260" role="img" aria-labelledby="fres-t"><title id="fres-t">Les trois courants décalés de 120° et leur somme, qui passe dans le neutre</title></svg></figure>
 </div>
-</div>
+<p class="expl" style="margin:4px 0 0">Chaque phase est une flèche, décalée des autres d’un tiers de tour. Trois flèches égales se compensent : rien dans le neutre. Ce qui ne se compense pas, la flèche bleue, passe dans le neutre.</p>
 <div class="eq-kpi" aria-live="polite">
 <div><span>Moyenne des phases</span><b id="k-moy">–</b></div>
 <div><span>Plus grand écart à la moyenne</span><b id="k-ecart">–</b></div>
 <div><span>Déséquilibre</span><b id="k-pc">–</b></div>
 <div><span>Courant dans le neutre</span><b id="k-n">–</b></div>
 </div>
-<div id="pas" class="eq-step" aria-live="polite" hidden></div>
+</div>
+</div>
 </section>
 
 <section class="card" aria-labelledby="t-calc">
@@ -71,8 +74,11 @@
 <p class="expl"><b>Sources.</b> Formule du déséquilibre, effets et connexions desserrées : <a href="https://fluke.com/fr/apprendre/blog/moteurs-variateurs-pompes-compresseurs/desequilibre-de-tension">Fluke, « Déséquilibre de tension »</a> (lu le 16/12/2026). Courant du neutre et déséquilibre des charges monophasées : <a href="https://chauvin-arnoux.at/sites/default/files/D00ZQG50.PDF">Chauvin Arnoux, document D00ZQG50</a>. Harmoniques dans le neutre : <a href="https://sti.eduscol.education.fr/sites/eduscol.education.fr.sti/files/ressources/techniques/3309/3309-ct202.pdf">Schneider Electric, Cahier technique n° 202</a>. Valeurs de l’exemple : calculées.</p>
 <footer><div class="flogo"><img src="assets/img/logo-consulteam-groupe-valto.png" alt="Consulteam Groupe · Groupe Valto" width="150" height="59" data-nozoom></div>Conception et ingénierie pédagogique : Benoît Deflandre · Contact et informations : formation@consul-team.fr. Édition du 2 décembre 2026, outil d’équilibrage ajouté le 16 décembre 2026. <a href="REGISTRE-SOURCES.md">Sources et limites</a> · <a href="QA.md">Contrôles</a><br>Formation, lecture et score ne constituent pas un titre d’habilitation : il est délivré par l’employeur après avis, selon les opérations confiées.</footer></main><script src="assets/lightbox.js"></script><style>
 .eq-tools{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 14px}
-.eq-grid{display:grid;grid-template-columns:minmax(280px,1fr) minmax(280px,1.1fr);gap:18px;align-items:start}
-@media(max-width:820px){.eq-grid{grid-template-columns:1fr}}
+.eq-grid{display:grid;grid-template-columns:minmax(280px,1fr) minmax(300px,1.1fr);gap:22px;align-items:start}
+.eq-vis{position:sticky;top:175px;background:var(--w);border:1px solid var(--l);border-radius:12px;padding:12px 14px}
+.eq-leg{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;color:var(--m);margin:6px 0 0}.eq-leg i{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:5px;border:1px solid #9aa4b0}
+.eq-charts{display:grid;grid-template-columns:1.35fr 1fr;gap:10px;align-items:start;margin-top:6px}.eq-charts figure{margin:0}.eq-charts figcaption{font:700 15px/1.3 var(--ff);color:var(--m);margin-bottom:4px;text-align:center}#fres{max-width:240px;margin:0 auto}
+@media(max-width:1100px){.eq-charts{grid-template-columns:1fr}}@media(max-width:820px){.eq-grid{grid-template-columns:1fr}.eq-vis{position:static;order:-1}#fres{max-width:220px}}
 .eq-circ{display:grid;gap:8px}
 .eq-c{display:grid;grid-template-columns:1fr auto;gap:4px 10px;align-items:center;padding:8px 10px;border:1px solid var(--l);border-left:7px solid var(--c,#8899aa);border-radius:8px;background:var(--bg);transition:border-color .4s,box-shadow .4s}
 .eq-c.hl{box-shadow:0 0 0 3px var(--y)}
@@ -80,25 +86,25 @@
 .eq-c .ph{display:flex;gap:4px}
 .eq-c .ph button{min-width:44px;min-height:40px;padding:4px 8px;font-size:15px;background:transparent;color:var(--i);border:2px solid var(--l)}
 .eq-c .ph button[aria-pressed=true]{color:#fff;border-color:transparent}
-.eq-c .ph button[data-p="0"][aria-pressed=true]{background:#8a5a00}
-.eq-c .ph button[data-p="1"][aria-pressed=true]{background:#0b5394}
-.eq-c .ph button[data-p="2"][aria-pressed=true]{background:#3d4b5c}
+.eq-c .ph button[data-p="0"][aria-pressed=true]{background:#8a4b1c}
+.eq-c .ph button[data-p="1"][aria-pressed=true]{background:#262626;box-shadow:inset 0 0 0 1px #9aa4b0}
+.eq-c .ph button[data-p="2"][aria-pressed=true]{background:#6b7178}
 .eq-vis svg{width:100%;height:auto;display:block}
-.eq-kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:14px}
+.eq-kpi{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:10px}
 .eq-kpi div{background:var(--bg);border:1px solid var(--l);border-radius:8px;padding:8px 12px}
 .eq-kpi span{display:block;font-size:14px;color:var(--m)}.eq-kpi b{font:700 24px/1.2 var(--ff)}
-.eq-step{margin-top:14px;padding:12px 16px;border-left:7px solid var(--y);border-radius:8px;background:var(--bg)}
+.eq-step{margin:0 0 14px;padding:12px 16px;border-left:7px solid var(--y);border-radius:8px;background:var(--bg)}
 .eq-ol li{margin:6px 0}
 .eq-q{margin:12px 0}.eq-q label{display:block;margin:4px 0;cursor:pointer}
 .eq-q .r{font-size:15px;margin-top:4px}.eq-q .r.ok{color:var(--ok)}.eq-q .r.ko{color:var(--ko)}
-.eq text{font-family:var(--fb)}
+.eq svg text{font-family:var(--fb);paint-order:stroke;stroke:var(--w);stroke-width:4px;stroke-linejoin:round}
 @media print{.eq-tools,.eq-c .ph{display:none}}
 </style>
 <script>
 (function(){
 'use strict';
 var RM=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
-var PH=['L1','L2','L3'],COL=['#b07400','#1f77c8','#5c6b7d'];
+var PH=['L1','L2','L3'],COL=['#8a4b1c','#262626','#8a9099'],NCOL='#1f6fc0';
 var C=[['Four',16],['Lave-linge',16],['Chauffe-eau',10],['Radiateurs du séjour',10],['Lave-vaisselle',8],['Prises de la cuisine',6],['Prises des chambres',6],['Éclairage',4]];
 var DEPART=[0,0,0,1,1,2,2,2];
 var aff=DEPART.slice(),shown=[0,0,0],shownN=[0,0],raf=0,busy=false;
@@ -114,29 +120,34 @@ C.forEach(function(c,i){var d=document.createElement('div');d.className='eq-c';d
 d.innerHTML='<div class="nm">'+c[0]+'<small>'+c[1]+' A</small></div><div class="ph" role="group" aria-label="Phase du circuit '+c[0]+'">'+PH.map(function(p,j){return '<button type="button" data-i="'+i+'" data-p="'+j+'" aria-pressed="false">'+p+'</button>'}).join('')+'</div>';box.appendChild(d)});
 box.addEventListener('click',function(e){var b=e.target.closest('button');if(!b||busy)return;aff[+b.dataset.i]=+b.dataset.p;$('pas').hidden=true;maj()});
 /* barres */
-var B=$('bars'),bar=[],lab=[],H=190,Y0=215,MAX=80;
+var B=$('bars'),bar=[],lab=[],H=165,Y0=200,MAX=76;
 el('line',{x1:20,y1:Y0,x2:345,y2:Y0,stroke:'currentColor','stroke-opacity':.4},B);
-[0,1,2,3].forEach(function(k){var x=35+k*80,c=k<3?COL[k]:'#c0392b';bar[k]=el('rect',{x:x,y:Y0,width:56,height:0,rx:5,fill:c},B);
+[0,1,2,3].forEach(function(k){var x=35+k*80,c=k<3?COL[k]:NCOL;bar[k]=el('rect',{x:x,y:Y0,width:56,height:0,rx:5,fill:c,stroke:'#9aa4b0','stroke-width':k===1?1.5:0},B);
 lab[k]=el('text',{x:x+28,y:Y0-6,'text-anchor':'middle','font-size':17,'font-weight':700,fill:'currentColor'},B);
 var n=el('text',{x:x+28,y:Y0+24,'text-anchor':'middle','font-size':16,fill:'currentColor'},B);n.textContent=k<3?PH[k]:'Neutre'});
 var moyL=el('line',{x1:25,x2:270,y1:Y0,y2:Y0,stroke:'currentColor','stroke-dasharray':'6 5','stroke-width':2},B);
-var moyT=el('text',{x:268,y:Y0,'text-anchor':'end','font-size':13,fill:'currentColor'},B);
+el('line',{x1:20,x2:46,y1:14,y2:14,stroke:'currentColor','stroke-dasharray':'6 5','stroke-width':2},B);
+var moyT=el('text',{x:52,y:19,'font-size':14,fill:'currentColor'},B);
 /* Fresnel */
-var F=$('fres'),R=100,SC=R/MAX;
-el('circle',{r:3,fill:'currentColor'},F);
-var dir=[0,1,2].map(function(k){var a=-Math.PI/2+k*2*Math.PI/3;return [Math.cos(a),Math.sin(a)]});
-dir.forEach(function(d,k){el('line',{x1:0,y1:0,x2:d[0]*118,y2:d[1]*118,stroke:COL[k],'stroke-opacity':.3,'stroke-dasharray':'3 4'},F);var t=el('text',{x:d[0]*124,y:d[1]*124+5,'text-anchor':'middle','font-size':14,'font-weight':700,fill:COL[k]},F);t.textContent=PH[k]});
-var defs=el('defs',{},F);[0,1,2,3].forEach(function(k){var m=el('marker',{id:'ar'+k,viewBox:'0 0 10 10',refX:8,refY:5,markerWidth:5,markerHeight:5,orient:'auto-start-reverse'},defs);el('path',{d:'M0,0L10,5L0,10z',fill:k<3?COL[k]:'#c0392b'},m)});
+var F=$('fres');
+el('circle',{r:100,fill:'none',stroke:'currentColor','stroke-opacity':.12},F);el('circle',{r:4,fill:'currentColor'},F);
+var vl=[0,1,2].map(function(k){var t=el('text',{'text-anchor':'middle','font-size':15,'font-weight':700,fill:k===1?'currentColor':COL[k]},F);t.textContent=PH[k];return t});
+var nl=el('text',{'text-anchor':'middle','font-size':14,'font-weight':700,fill:NCOL},F);nl.textContent='neutre';
+var defs=el('defs',{},F);[0,1,2,3].forEach(function(k){var m=el('marker',{id:'ar'+k,viewBox:'0 0 10 10',refX:8,refY:5,markerWidth:k<3?3.2:2.2,markerHeight:k<3?3.2:2.2,orient:'auto-start-reverse'},defs);el('path',{d:'M0,0L10,5L0,10z',fill:k<3?COL[k]:NCOL},m)});
+var halo=el('line',{stroke:'#9aa4b0','stroke-width':8,'stroke-linecap':'round'},F);
 var vec=[0,1,2].map(function(k){return el('line',{stroke:COL[k],'stroke-width':5,'stroke-linecap':'round','marker-end':'url(#ar'+k+')'},F)});
-var vn=el('line',{stroke:'#c0392b','stroke-width':4,'stroke-dasharray':'7 5','marker-end':'url(#ar3)'},F);
+var vn=el('line',{stroke:NCOL,'stroke-opacity':.9,'stroke-width':9,'marker-end':'url(#ar3)'},F);
 function draw(t){
 t.forEach(function(v,k){var h=Math.min(v,MAX)/MAX*H;bar[k].setAttribute('y',Y0-h);bar[k].setAttribute('height',h);lab[k].setAttribute('y',Y0-h-7);lab[k].textContent=fr(v,0)+' A'});
 var n=neutre(t),nm=Math.hypot(n[0],n[1]),h=Math.min(nm,MAX)/MAX*H;bar[3].setAttribute('y',Y0-h);bar[3].setAttribute('height',h);lab[3].setAttribute('y',Y0-h-7);lab[3].textContent=fr(nm,1)+' A';
-var m=(t[0]+t[1]+t[2])/3,ym=Y0-m/MAX*H;moyL.setAttribute('y1',ym);moyL.setAttribute('y2',ym);moyT.setAttribute('y',ym-5);moyT.textContent='moyenne '+fr(m,1)+' A';
-/* bout à bout, origine décalée pour centrer */
-var sx=0,sy=0,P=[];t.forEach(function(v,k){var a=-Math.PI/2+k*2*Math.PI/3,dx=Math.cos(a)*v*SC,dy=Math.sin(a)*v*SC;P.push([sx,sy,sx+dx,sy+dy]);sx+=dx;sy+=dy});
-var ox=-sx/2,oy=-sy/2;P.forEach(function(p,k){vec[k].setAttribute('x1',p[0]+ox);vec[k].setAttribute('y1',p[1]+oy);vec[k].setAttribute('x2',p[2]+ox);vec[k].setAttribute('y2',p[3]+oy)});
-vn.setAttribute('x1',sx+ox);vn.setAttribute('y1',sy+oy);vn.setAttribute('x2',ox);vn.setAttribute('y2',oy);vn.style.display=nm<0.3?'none':''}
+var m=(t[0]+t[1]+t[2])/3,ym=Y0-m/MAX*H;moyL.setAttribute('y1',ym);moyL.setAttribute('y2',ym);moyT.textContent='moyenne '+fr(m,1)+' A';
+/* étoile : chaque phase part du centre ; la flèche bleue est leur somme, le courant du neutre */
+var SC=100/Math.max(20,t[0],t[1],t[2]);
+t.forEach(function(v,k){var a=-Math.PI/2+k*2*Math.PI/3,x=Math.cos(a)*v*SC,y=Math.sin(a)*v*SC;vec[k].setAttribute('x1',0);vec[k].setAttribute('y1',0);vec[k].setAttribute('x2',x);vec[k].setAttribute('y2',y);vec[k].style.display=v<0.5?'none':'';vl[k].setAttribute('x',Math.cos(a)*(v*SC+16));vl[k].setAttribute('y',Math.sin(a)*(v*SC+16)+5);});
+var nx=0,ny=0;t.forEach(function(v,k){var a=-Math.PI/2+k*2*Math.PI/3;nx+=Math.cos(a)*v*SC;ny+=Math.sin(a)*v*SC});
+['x1','y1','x2','y2'].forEach(function(k){halo.setAttribute(k,vec[1].getAttribute(k))});halo.style.display=vec[1].style.display;var hx=+vec[1].getAttribute('x2'),hy=+vec[1].getAttribute('y2'),hl=Math.hypot(hx,hy)||1;halo.setAttribute('x2',hx-hx/hl*6);halo.setAttribute('y2',hy-hy/hl*6);vn.setAttribute('x1',0);vn.setAttribute('y1',0);vn.setAttribute('x2',nx);vn.setAttribute('y2',ny);
+var L=Math.hypot(nx,ny)||1,px=-ny/L,py=nx/L;nl.setAttribute('x',nx/2+px*34);nl.setAttribute('y',ny/2+py*34+5);
+var hide=Math.hypot(nx,ny)<16;vn.style.display=hide?'none':'';nl.style.display=hide?'none':''}
 function anim(to){cancelAnimationFrame(raf);var from=shown.slice();if(RM){shown=to.slice();draw(shown);return}var t0=performance.now();(function f(now){var k=Math.min(1,(now-t0)/650),e=k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2;shown=from.map(function(v,i){return v+(to[i]-v)*e});draw(shown);if(k<1)raf=requestAnimationFrame(f)})(t0)}
 function maj(){var t=totals(aff);
 C.forEach(function(c,i){var d=$('c'+i);d.style.setProperty('--c',COL[aff[i]]);d.querySelectorAll('button').forEach(function(b){b.setAttribute('aria-pressed',+b.dataset.p===aff[i]?'true':'false')})});

@@ -69,3 +69,10 @@ Points de vigilance, non modifiés : (1) accès formateur : le contenu est chiff
 - Sources : Enedis, annexe 5 « Modalités techniques d’utilisation des supports communs » (23/03/2015) ; arrêté du 9 juillet 2013 ; CSPS télécommunications (juin 2024) ; INRS ED 6127.
 - Affiche partie 01 et affiche de synthèse : mention « Exemple agroalimentaire fictif » remplacée par « Exemple fictif » ; en-têtes de la médiathèque publique recalés sur A260H4A · CIRCET.
 - Contrôles : 64 pages bureau et mobile (aucun code, débordement, 404 ni erreur JS), 39 routes du cours, évaluation 75 tirées (thème circet présent), pages chiffrées aller-retour OK.
+
+## 16/12/2026 (soir) · Audit CIRCET et intitulés d’évaluation
+- Hors-sujet retiré : 11 cas pratiques réécrits en situations télécoms (nœud de raccordement optique, shelter, armoire de rue, groupe électrogène, onduleur et batteries) dans le livret, le cahier, les scénarios, l’animation et les corrigés formateur.
+- Visuels : affiches, panneaux et photos d’usine (IA) retirés du parcours, du livret, de l’animation, de l’accueil, de la galerie et de la médiathèque ; remplacés par des schémas vectoriels. Nouveaux : `circet-sources`, `circet-onduleur`, `circet-pluie`, `circet-symboles`, `circet-synthese`. Galerie : 27 schémas.
+- Évaluation : 130 intitulés reformulés (phrases courtes, vocabulaire simple, sigles expliqués) ; 5 questions hors sujet (photovoltaïque, logement, domotique, borne de recharge) remplacées par des cas CIRCET. Banque de 131, 75 tirées.
+- Tableau « Quel symbole pour quel geste » (H0V, B0, B2V, BR, BC) ajouté au parcours et au livret.
+- Contrôles : 64 pages bureau et mobile, 39 routes du cours, évaluation (inscription, 75 tirées), chiffrement aller-retour 34 pages, recherche des termes industriels dans le site et les PDF.

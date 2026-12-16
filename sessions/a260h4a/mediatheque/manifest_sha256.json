@@ -16,8 +16,8 @@
  },
  {
   "file": "cahier-apprenant.html",
-  "bytes": 10894,
-  "sha256": "817a9d2387a73b5ec2e47b76ca1b4cc50d016ce65d49d06b3f227b5a2419c485"
+  "bytes": 11215,
+  "sha256": "d865abb5a55c9a179d81a132dd6c570dc8cc54443f349a0e888cd2f51ece4773"
  },
  {
   "file": "catalogue.json",
@@ -26,8 +26,8 @@
  },
  {
   "file": "corrige-formateur.html",
-  "bytes": 14236,
-  "sha256": "92f3671a9e094e09b8f1fe57fd316305fa3eb7bb2c70b2a167ad0b5bd84b2672"
+  "bytes": 14756,
+  "sha256": "421c73107827fe214a088b32fe544a786af3c16d7230f3bbf1694ce6b82e9c50"
  },
  {
   "file": "fiches/P01.html",
@@ -291,8 +291,8 @@
  },
  {
   "file": "index.html",
-  "bytes": 19835,
-  "sha256": "c4e0525d867a0303957e36a06bdab73e5aaca1da2cfdcd45def32472ec42f9e7"
+  "bytes": 14094,
+  "sha256": "b6feb0ea9db219b10f8e78166cab3353d3bbb8a7da5868efaeabf1b8b239b8da"
  },
  {
   "file": "photos/P01.png",
@@ -321,23 +321,23 @@
  },
  {
   "file": "scenarios/C01.html",
-  "bytes": 5348,
-  "sha256": "26d4ca7ba0b1340b8e3bc09008a2679d47c5ff170db2fdf4c73448b754cdc672"
+  "bytes": 5420,
+  "sha256": "86cc25de33b7ad3fa30aea6e7c498dce1163cd5dbbfd562550d1ad0b56f9b4e5"
  },
  {
   "file": "scenarios/C02.html",
-  "bytes": 5121,
-  "sha256": "4ec20a3be0089b5cbc52ae09f24e24b471ad56028c2ff964edd79f47db281c51"
+  "bytes": 5209,
+  "sha256": "b7cb3b0ce5f57ffd88c80cd98fd44958dfc47bd1995f6ded712b3982dc82ef80"
  },
  {
   "file": "scenarios/C03.html",
-  "bytes": 4934,
-  "sha256": "1988be11f86e3e56f7578a274dc1be5f4a95766457e5c43ac787db916c89bc21"
+  "bytes": 5030,
+  "sha256": "1b26fd17afe248ea6c89f02a02bf56d425d7c0f0c639620922e5e2d2017d78e0"
  },
  {
   "file": "scenarios/C04.html",
-  "bytes": 5164,
-  "sha256": "d43c604e9f86647f36ce1f905fccdf5c7342cfe0d53a2403e123d09afc5560b7"
+  "bytes": 5181,
+  "sha256": "7adedb4d7b25654c10b6e0d783af3fd7116edf951e5e5086ef26dc85a7dd6c5b"
  },
  {
   "file": "scenarios/C05.html",
@@ -346,8 +346,8 @@
  },
  {
   "file": "scenarios/C06.html",
-  "bytes": 4889,
-  "sha256": "5e0d1ac4f9c59e3ec0322b9992cc6be8db237bcae7e4008d1bdb154c5eeede48"
+  "bytes": 4953,
+  "sha256": "d22e1dd6d32d3674ae0e29d7697b5746bf752cace94195dc98ed6be5d7384581"
  },
  {
   "file": "scenarios/C07.html",
@@ -356,13 +356,13 @@
  },
  {
   "file": "scenarios/C08.html",
-  "bytes": 4753,
-  "sha256": "45122d5db0557b3e1092b04e150406b7e7e88495ddebe163445c75e172ff6ff6"
+  "bytes": 4803,
+  "sha256": "b38499dbcac281f971a7181261cb7095ef4cc051049a3edc61025b8114888348"
  },
  {
   "file": "scenarios/C09.html",
-  "bytes": 4896,
-  "sha256": "61194102b4ff863d18c8b691288c70a25226c190851c7859dccbeefd46e77417"
+  "bytes": 4892,
+  "sha256": "30ff86b17be162d478eb5bcc781be1ca4177eea625bff45cc8658f4813c3ebc3"
  },
  {
   "file": "scenarios/C10.html",
@@ -371,13 +371,13 @@
  },
  {
   "file": "scenarios/C11.html",
-  "bytes": 4841,
-  "sha256": "067c056c7a68a7b2784dbed2768498c2c97ec1787fc375e8c54e68ab64bb9202"
+  "bytes": 4877,
+  "sha256": "2f0247fa1483496e462a0857e94207b9153fefb8658b02b819c721848db92206"
  },
  {
   "file": "scenarios/index.html",
-  "bytes": 6270,
-  "sha256": "2a199b6d5326673e6bba2a4d0cc6ddd4b8be4006eae9188960255b723a679c3f"
+  "bytes": 6591,
+  "sha256": "8ce4d824e37064ff9f31c3d29eca0795c790974ad32c13b3fcbc7b1c125815c4"
  },
  {
   "file": "sources.html",

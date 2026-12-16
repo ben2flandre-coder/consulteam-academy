@@ -38,7 +38,7 @@ function flash(){
     var m=score===N?'Sans faute.':score>=4?'Très bien.':score>=3?'Correct : relisez les explications des erreurs.':'À reprendre : le socle électrique et le parcours vous aident à revoir les notions.';
     var h='<div class="fl-end"><p class="fl-score">'+score+' / '+N+'</p><p>'+m+'</p><ul class="fl-rev">';
     res.forEach(function(x){h+='<li class="'+(x[1]?'ok':'ko')+'">'+(x[1]?'✔ ':'✘ ')+esc(QB[x[0]].q)+(x[1]?'':'<br><small>'+esc(QB[x[0]].o[QB[x[0]].c])+'</small>')+'</li>'});
-    h+='</ul><p class="fl-best">Meilleur score : '+st.best+' / '+N+' · '+st.n+' série(s) jouée(s)</p><p><button class="dq-btn" id="flr" type="button">Rejouer 5 questions</button> <a class="dq-link" href="parcours.html">Retour au parcours</a> · <a class="dq-link" href="evaluation.html">Évaluation complète (40 questions)</a></p><p class="dq-sub">Cet entraînement ne remplace ni l’évaluation de la session ni l’habilitation, délivrée par l’employeur.</p></div>';
+    h+='</ul><p class="fl-best">Meilleur score : '+st.best+' / '+N+' · '+st.n+' série(s) jouée(s)</p><p><button class="dq-btn" id="flr" type="button">Rejouer 5 questions</button> <a class="dq-link" href="parcours.html">Retour au parcours</a> · <a class="dq-link" href="evaluation.html">Évaluation complète (75 questions)</a></p><p class="dq-sub">Cet entraînement ne remplace ni l’évaluation de la session ni l’habilitation, délivrée par l’employeur.</p></div>';
     host.innerHTML=h;$('#flr').addEventListener('click',start);var f=$('#flr');if(f)f.focus()}
   start()}
 function progress(){

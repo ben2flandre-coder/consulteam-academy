@@ -56,3 +56,10 @@ Points de vigilance, non modifiés : (1) accès formateur : le contenu est chiff
 - Mode animation : 66 diapositives, planning aligné sur le livret (17/12 08:30–12:00 et 13:00–16:30, 18/12 08:30–12:00), diapositives propres au site d’une session antérieure retirées, QR codes régénérés vers A260H4A, jalons de fin de jour 1 et de reprise.
 - Livret de formation : annexes « Accident : que faire ? » et « Mon parcours : repères et suivi » (35 pages).
 - Limites : le moteur de diaporama issu d'une session antérieure n'a pas la barre de renvois (deck-plus) des diaporamas plus récents ; les renvois passent par les QR codes. Symboles de chaque participant à relever sur leur titre en séance.
+
+## 16/12/2026 : alignement sur A260IMA et A260E2A
+- Évaluation : inscription obligatoire (prénom, nom, e-mail, service ; espaces seuls refusés) avant l’affichage des questions ; 75 questions tirées au hasard par thème dans une banque de 125 (120 de la banque A260IMA + 5 questions H0V, B0, B1, BE Manœuvre propres à cette session). Contrôlé en navigateur : 75 questions distinctes, deux tirages différents, score sur 75.
+- Questions flash et défi du jour : banque portée à 114 questions à réponse unique.
+- Codes internes retirés de l’affichage (légendes, textes alternatifs, titres de schémas, pieds de schémas « sources : S.. », panneaux, scénarios, médiathèque, pages formateur chiffrées, notes de l’animateur). Contrôle automatique du texte rendu sur les 64 pages, ordinateur et mobile : aucun code restant hors références normatives (NF C 18-510 A1, A2).
+- Outil `equilibrage.html` porté depuis A260IMA ; liens depuis l’accueil, le parcours (séquence 4), le cours, le livret ; diapositive ajoutée au mode animation (séquence 4, avec QR code).
+- Pages chiffrées : déchiffrées, nettoyées, rechiffrées avec la même clé (sel de la session) ; aller-retour vérifié sur les 34 pages ; `mediatheque/manifest_sha256.json` recalculé.

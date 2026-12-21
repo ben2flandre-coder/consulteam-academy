@@ -36,3 +36,10 @@ Limites : NF C 18-510 non consultée ; fascicule 2 § 6.2 non relu le 09/12 ; te
 - Diapositive « Évaluation théorique » : 28 questions corrigé en 42 (nombre réel).
 - symbole.svg : chevauchement de texte corrigé.
 - Tests : 10 pages OK (1280 et 390 px), aucune erreur JS, évaluation 42/42, accès formateur et animation OK.
+
+## Complément AIPR / BF-HF (21/12/2026)
+- Nouvelle page `aipr-bfhf.html` ; liens ajoutés dans index, parcours (S1), livret en ligne (S1) et ressources. Aucun autre texte modifié.
+- Références revérifiées : JO du 7/07/2024 (arrêté NOR TSST2418886A, art. 9, 10, 11, 33 : art. 10 et 11 en vigueur le 7/07/2027) ; décret n° 2024-552 (R. 4535-12-1, R. 4544-13, -14, -15, -31, -32, -33) ; OPPBTP (fiche BF-HF du 02/10/2026) ; FNTP.
+- Tests : 5 pages à 1280 et 390 px, aucun débordement, aucune image cassée, aucune erreur JavaScript.
+- Livrets PDF (dépôt supports) : 2 pages insérées avant la 4e de couverture, sommaire, pagination n / N et date d'édition mis à jour par caviardage réel (ancien texte retiré du calque texte) ; comparaison pixel des pages inchangées : aucune différence hors pied de page.
+
